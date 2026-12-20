@@ -102,6 +102,10 @@ See [official references and maintenance](docs/official-references.md). It inclu
 - CONTRIBUTING.md: quality and contribution rules.
 - ROADMAP.md: planned releases.
 
+## Additional independent package: Software Product AI Skills
+
+This repository also contains a separate, folder-isolated software product lifecycle package covering discovery, user research, PRDs, UX/UI, architecture, APIs, AI features, implementation, QA, security, DevOps, and product analytics. Start at [software-product/README.md](software-product/README.md) and use its [master skill](software-product/SKILL.md). Its specialist skills, docs, templates, and test catalog are kept independent from screen-media workflows.
+
 ## Scope
 
 This repository is a production framework, not legal, clinical, or classification advice. It cannot guarantee audience reaction, legal compliance, platform acceptance, or commercial success. Escalate specialist decisions to qualified humans.
