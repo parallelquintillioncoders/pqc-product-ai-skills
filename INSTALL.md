@@ -4,13 +4,7 @@
 
 Requires **Node.js 22.20 or later**.
 
-The repository has been reorganised, but its GitHub repository rename is still pending. Use the currently valid repository path:
-
-```bash
-npx skills add parallelquintillioncoders/pqc-storytelling-media-ai-skills --all
-```
-
-After GitHub's repository rename to `pqc-product-ai-skills` is completed, use:
+Install all product skills directly from the renamed GitHub repository:
 
 ```bash
 npx skills add parallelquintillioncoders/pqc-product-ai-skills --all
@@ -23,17 +17,17 @@ The `--all` flag installs every discoverable skill in this repository to all age
 To make the skills available across projects, add `-g`:
 
 ```bash
-npx skills add parallelquintillioncoders/pqc-storytelling-media-ai-skills --all -g
+npx skills add parallelquintillioncoders/pqc-product-ai-skills --all -g
 ```
 
-After the repository rename, replace the source with `parallelquintillioncoders/pqc-product-ai-skills`.
+The global command uses the same current repository path.
 
 ## Preview before installing
 
 List the skills the CLI discovers:
 
 ```bash
-npx skills add parallelquintillioncoders/pqc-storytelling-media-ai-skills --list
+npx skills add parallelquintillioncoders/pqc-product-ai-skills --list
 ```
 
 ## Verify installation
@@ -47,7 +41,7 @@ npx skills list
 For example, install the product discovery and research methodology skills:
 
 ```bash
-npx skills add parallelquintillioncoders/pqc-storytelling-media-ai-skills --skill 01-product-discovery --skill 15-research-methodology-and-evidence-synthesis
+npx skills add parallelquintillioncoders/pqc-product-ai-skills --skill 01-product-discovery --skill 15-research-methodology-and-evidence-synthesis
 ```
 
 The CLI discovers skills from the repository's `skills/<skill-name>/SKILL.md` folders. The human documentation (README and MODULE-OVERVIEW) explains the library; the detailed `SKILL.md` files are the agent instructions.

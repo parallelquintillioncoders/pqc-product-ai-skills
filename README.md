@@ -16,16 +16,10 @@ A practical, modular skill library for taking software products from an idea to 
 Requires Node.js 22.20 or later. Run this from your project directory to install every product skill for the supported coding agents:
 
 ```bash
-npx skills add parallelquintillioncoders/pqc-storytelling-media-ai-skills --all
-```
-
-This uses the currently active GitHub repository name. Once the requested rename to `pqc-product-ai-skills` is completed, the command becomes:
-
-```bash
 npx skills add parallelquintillioncoders/pqc-product-ai-skills --all
 ```
 
-See [INSTALL.md](INSTALL.md) for project-wide vs global installation, selective installation, and verification. The CLI's `--all` option installs all skills from the repository to all detected agents without interactive selection.
+This command uses the current GitHub repository name and installs the complete product skill library. See [INSTALL.md](INSTALL.md) for project-wide vs global installation, selective installation, and verification. The CLI's `--all` option installs all skills from the repository to all detected agents without interactive selection.
 
 ## Product lifecycle at a glance
 
@@ -105,6 +99,6 @@ Read the [gate policy](docs/research-readiness-gate.md) and use the [gate templa
 5. Keep human owners accountable for business, safety, legal, security, privacy, and release decisions.
 6. Continue learning after launch; revisit assumptions when actual behaviour contradicts them.
 
-**Repository name target:** `pqc-product-ai-skills`
+**Repository:** [`parallelquintillioncoders/pqc-product-ai-skills`](https://github.com/parallelquintillioncoders/pqc-product-ai-skills)
 
 For detailed module responsibilities, handoffs, roles, and the inventory-product example, read [MODULE-OVERVIEW.md](MODULE-OVERVIEW.md).
