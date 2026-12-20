@@ -44,3 +44,8 @@
 ## Definition of done
 
 A skill is not complete because it contains prompts. It must define purpose, inputs, workflow, outputs, observable acceptance criteria, failure modes, safety/rights checks, and human sign-off. A project is not release-ready until applicable test cases pass or receive an explicitly documented, authorised exception.
+
+
+## Additional package — Software product lifecycle
+
+A separate software-product/ package has been added with 13 specialist skills, reusable PRD/research/architecture/QA/release templates, security and accessibility guidance, AI feature evaluation, and milestone test cases. See software-product/ROADMAP.md for its independent roadmap.
