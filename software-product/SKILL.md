@@ -33,6 +33,8 @@ Use for a new web, mobile, desktop, SaaS, enterprise, API, internal, or AI-enabl
 6. Define measurable success, guardrail, and operational metrics.
 7. Obtain product-owner approval before detailed implementation planning.
 
+For catalogue-based products, run skill 14 Product Search and Discovery during requirements and architecture. Define catalogue identity/variants, query classes, exact identifier behaviour, facets, filters, ranking policy, freshness, analytics, and search-specific acceptance tests before implementation.
+
 ## Phase 3 — Experience and architecture
 1. Run skill 05 UX/UI and accessibility.
 2. Validate navigation, task flows, empty/loading/error/success states, responsive behaviour, and accessibility.
@@ -41,6 +43,7 @@ Use for a new web, mobile, desktop, SaaS, enterprise, API, internal, or AI-enabl
 5. Run skill 08 for AI/automation features only when applicable.
 6. Record architecture decisions, data flows, trust boundaries, dependencies, costs, scalability assumptions, and failure modes.
 7. Review privacy, security, retention, backup, and observability before build approval.
+8. For catalogue search, approve the search API, index/read-model architecture, relevance evaluation set, and freshness/rollback policy.
 
 ## Phase 4 — Implementation
 1. Break requirements into vertical slices and tasks.

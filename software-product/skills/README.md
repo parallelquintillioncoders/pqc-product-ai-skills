@@ -17,3 +17,4 @@ Use the master skill at the package root to sequence the product lifecycle. Skil
 | 11 | [Security, privacy, and compliance](11-security-privacy-and-compliance/SKILL.md) | Threat controls and data governance |
 | 12 | [DevOps and operations](12-devops-release-and-operations/SKILL.md) | CI/CD, deployment, monitoring, and recovery |
 | 13 | [Analytics and product improvement](13-product-analytics-and-improvement/SKILL.md) | Outcome measurement and iteration |
+| 14 | [Product search and discovery](14-product-search-and-discovery/SKILL.md) | Product catalogue search, query understanding, relevance, facets, ranking, analytics, and QA |

@@ -75,3 +75,8 @@ Use this catalog as a starting point. Adapt each test to actual requirements, pl
 - Major/Minor/Observation: prioritise, assign owner, and record release impact.
 
 The catalog is not a universal compliance checklist. Product-specific tests must be added for the actual domain, users, contracts, integrations, and territories.
+
+
+## Product catalogue search (when applicable)
+
+Use the dedicated [product search test catalog](product-search-test-catalog.md) and [search QA skill](../skills/14-product-search-and-discovery/SKILL.md). It adds exact SKU/model/barcode, typo and synonym, typed attributes, variants/offers, facets/counts, sort, pagination, inventory/price freshness, autocomplete, tenant isolation, query injection, relevance regression, index rebuild, and latency tests.

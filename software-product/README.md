@@ -79,3 +79,8 @@ Maintain a product brief, research evidence, PRD, user journeys, design referenc
 ## Scope note
 
 This is an engineering and product-development framework, not legal, security-certification, medical, financial, or compliance advice. Verify applicable standards and laws for each product, sector, and territory. Obtain specialist review for regulated, high-risk, or safety-critical systems.
+
+
+## Dedicated catalogue-search capability
+
+For e-commerce, marketplaces, B2B catalogues, spare parts, or internal inventory, use the dedicated [Product Search and Discovery skill](skills/14-product-search-and-discovery/SKILL.md). It includes catalogue data contracts, query understanding, autocomplete, relevance, ranking, facets, filters, inventory/price freshness, analytics, security, and search-specific test suites.

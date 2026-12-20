@@ -10,3 +10,9 @@
 - [Operations and release](operations-and-release.md): deployment, observability, backup, and rollback.
 - [Data and analytics governance](data-and-analytics-governance.md): event collection and measurement discipline.
 - [Test-case catalog](test-case-catalog.md): suggested tests by project milestone.
+- [Product search architecture](product-search-architecture.md): catalogue index, query API, data flow, freshness, and engine selection.
+- [Search relevance and ranking](search-relevance-and-ranking.md): matching tiers, synonyms, facets, ranking policy, and evaluation.
+- [Search measurement and analytics](search-measurement-and-analytics.md): events, business metrics, relevance loop, and guardrails.
+- [Search security and privacy](search-security-and-privacy.md): tenant isolation, query abuse, query-log privacy, and index security.
+- [Product search test catalog](product-search-test-catalog.md): catalogue, query, facet, UX, security, relevance, and performance tests.
+- [Product search references](product-search-references.md): official engine and product-structured-data resources.

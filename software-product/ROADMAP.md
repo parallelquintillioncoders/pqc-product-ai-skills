@@ -42,3 +42,8 @@
 
 ## Definition of done
 A skill requires purpose, trigger, inputs, workflow, outputs, observable acceptance criteria, failure modes, and human gates. A project is not release-ready because it compiles; it must meet its requirements and pass applicable quality, security, privacy, accessibility, operational, and business acceptance tests.
+
+
+## Optional specialist pack — Product catalogue search
+
+**Foundation implemented:** Product Search and Discovery skill, architecture/relevance/analytics/security guides, product-search test catalogue, catalogue/API/relevance/synonym/event templates, and example test cases. Future extensions can add engine-specific implementation packs and domain presets.

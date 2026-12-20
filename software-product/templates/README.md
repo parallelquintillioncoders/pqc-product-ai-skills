@@ -12,3 +12,10 @@
 - [Test-case suite](test-case-suite.md): plan and record milestone QA.
 - [Release checklist](release-checklist.md): verify production readiness.
 - [Analytics plan](analytics-plan.md): define useful metrics and privacy boundaries.
+- [Product-search brief](product-search-brief.md): define catalogue, users, query behaviours, scale, freshness, and outcomes.
+- [Product catalogue data contract](product-catalog-data-contract.md): define product, variant, offer, inventory, and indexed fields.
+- [Search API contract](search-api-contract.md): define safe structured request/response and error behaviour.
+- [Search relevance judgement set](search-relevance-judgment-set.md): grade product matches for a golden query set.
+- [Search synonym dictionary](search-synonym-dictionary.md): govern aliases, synonyms, and query rewrites.
+- [Search test suite](search-test-suite.md): execute product-search-specific cases.
+- [Search event spec](search-event-spec.md): define privacy-aware search analytics events.
