@@ -3,6 +3,9 @@
 - [Problem brief](problem-brief.md): describe and validate the user problem.
 - [Product brief](product-brief.md): define vision, scope, constraints, and outcomes.
 - [User research plan](user-research-plan.md): plan ethical, decision-focused research.
+- [Research evidence register](research-evidence-register.md): track source provenance, quality, findings, counter-evidence, and confidence.
+- [Research search log](research-search-log.md): preserve desk/literature search strings, dates, scope, and exclusions.
+- [Research synthesis and decision memo](research-synthesis.md): connect evidence to conclusions and product decisions.
 - [Persona and journey](persona-and-journey.md): record behaviour-based user patterns and journeys.
 - [PRD](prd-template.md): capture functional and non-functional requirements.
 - [Acceptance criteria](acceptance-criteria.md): convert requirements into testable scenarios.

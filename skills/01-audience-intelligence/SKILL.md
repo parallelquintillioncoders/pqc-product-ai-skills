@@ -46,3 +46,17 @@ Use for a new film, short, series, animation, screenplay, or major audience pivo
 
 ## Human gate
 The producer or audience-research lead approves the profile. A privacy reviewer must approve research involving minors or sensitive personal data.
+
+
+## Research quality protocol
+
+- Select methods from the question: interviews for motivations and interpretation, observation for real viewing context, screening for comprehension and reaction, surveys for population patterns only with defensible sampling, and desk research for external context.
+- Record recruitment, eligibility, participant count, session date, territory, language, viewing mode, incentives, instruments, and missing perspectives.
+- Do not use a fixed universal sample size. For exploratory qualitative work, explain coverage and whether additional sessions materially change themes; for quantitative claims, justify sampling and precision/power.
+- Keep audience behaviour, stated preference, creative interpretation, and prediction separate. A person saying they like a concept is not proof they will watch or recommend it.
+- Do not treat social comments, online polls, fan communities, or a convenience sample as representative.
+- Preserve contradictory reactions and avoid forcing one participant to speak for an entire cultural or demographic group.
+- Record source quality, dates, sponsorship/conflicts, limitations, and corroboration for secondary claims.
+- Disclose AI-assisted transcription, translation, analysis, or synthetic responses. Verify output against original research records; synthetic participants are not real audience evidence.
+
+See [Research methodology and evidence quality](../../docs/research-methodology-and-evidence.md) for the shared protocol.

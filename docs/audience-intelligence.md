@@ -39,3 +39,10 @@ Ask what viewers understood, felt, expected, noticed, and found confusing. Do no
 ## Quality gate
 
 Every material audience claim must have a source, date, sample/context, confidence level, and limitation. Sensitive attributes must not be inferred or used for individual-level emotional targeting.
+
+
+## Research quality controls
+
+For each audience claim, record the evidence source, date, territory, participant group, method, sample/recruitment, sponsor/conflict, limitations, and confidence. Prefer primary evidence for audience behaviour and authoritative sources for external facts. Triangulate interviews, observation, screening tests, surveys, and aggregate analytics only when they answer complementary questions. Preserve contradictory findings and state who was not represented. Do not present a convenience sample or social-media response as statistically representative.
+
+For the full method-selection, sampling, participant-safety, analysis, and AI-disclosure protocol, see [Research methodology and evidence quality](research-methodology-and-evidence.md).

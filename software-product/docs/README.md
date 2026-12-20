@@ -1,5 +1,7 @@
 # Software Product Documentation Index
 
+- [Research methodology and evidence quality](research-methodology-and-evidence.md): method selection, source appraisal, sampling, analysis, market research, and AI disclosure.
+
 - [Product lifecycle](product-lifecycle.md): discovery through post-launch improvement.
 - [Requirements quality](requirements-quality.md): atomic, traceable, testable requirements.
 - [Architecture principles](architecture-principles.md): proportionate design and decision records.

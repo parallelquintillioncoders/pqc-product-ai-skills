@@ -39,3 +39,17 @@ Writing fictional personas and presenting them as evidence; surveying only frien
 
 ## Human gate
 Research lead and product owner approve conclusions. Privacy or safeguarding review is required where participant risks warrant it.
+
+
+## Research rigor additions
+
+- Choose the method from the question: interviews for experiences and motivations; contextual inquiry/observation for real workflows and workarounds; diary studies for behaviour over time; usability tests for task performance and usability problems; surveys for measuring patterns across a defined population; analytics for observed product behaviour.
+- Use purposive or maximum-variation recruitment to cover meaningful roles, tasks, environments, skill levels, accessibility needs, and edge cases. Record recruitment source, eligibility rules, incentives, refusals/drop-outs where available, and missing perspectives.
+- Do not use a universal participant count. For generative qualitative work, continue until additional sessions are no longer changing the themes that matter to the decision (saturation); broader or more heterogeneous populations require broader coverage. For iterative usability tests, run small rounds, fix issues, and retest. Quantitative sample size must be justified by population, sampling design, precision or power target, expected effect/variance, and nonresponse.
+- Do not call an opt-in convenience survey representative. Do not report a conventional margin of error for a non-probability sample unless an appropriate model and assumptions justify it.
+- Keep a traceable chain from raw notes/data to codes, themes, needs, personas, journeys, and product decisions. Preserve contradictory and minority evidence rather than forcing consensus.
+- Use an analysis plan before reviewing results when confirmation bias or high-stakes decisions are likely. Where multiple researchers code qualitative data, agree a codebook and reconcile differences; report the procedure rather than implying perfect objectivity.
+- For remote, disabled, low-bandwidth, multilingual, or low-literacy participants, adapt recruitment, consent, materials, and session format. Do not infer inability from disability or age.
+- AI can assist transcription, translation, search, or first-pass coding only when approved for the data. Verify source passages and translations, disclose material AI use, maintain human review, and never treat AI-generated personas or synthetic responses as evidence of real users.
+
+For the reusable protocol, source-quality rubric, mixed-method synthesis, and disclosure checklist, follow [Research Methodology and Evidence Synthesis](../15-research-methodology-and-evidence-synthesis/SKILL.md).

@@ -17,3 +17,8 @@ Changes to requirements, architecture, code, dependencies, infrastructure, or da
 
 ## Review
 Security, privacy, child-data, payment, healthcare, identity, or other regulated/high-impact workflows require review by a suitably qualified human. AI-generated guidance cannot provide legal or security certification.
+
+
+## Research-content requirements
+
+Research-related skills and examples must state the research question, decision context, source/method provenance, dates, sample or population, limitations, contradictory evidence, and human review. Do not present generated participants, synthetic responses, invented citations, or vendor claims as independent evidence. If AI assists with collection or processing, explain the task and human validation. Update evidence/search/synthesis templates when research requirements change.

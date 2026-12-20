@@ -50,3 +50,14 @@ Use after premise, outline, script, animatic, rough cut, final cut, or localizat
 
 ## Human gate
 The research lead and creative owner jointly interpret results. Privacy/safeguarding review is required where appropriate.
+
+
+## Measurement and reporting additions
+
+- Define separate questions for comprehension, emotional response, preference, accessibility, and viewing intent; do not collapse them into a single satisfaction score.
+- If comparing versions, keep the task, context, recruitment criteria, and measurement consistent. Randomise order where order effects matter and record the limitations.
+- Use quantitative claims only when the sample and analysis support them. Small or self-selected screenings are diagnostic; they are not estimates of the whole market.
+- Record exact question wording, session mode, dates, sample/recruitment, incentives, exclusions, missing data, and any AI-assisted transcription/coding with human validation.
+- Report negative cases and uncertainty, not only the feedback that supports the preferred cut.
+
+See [Research methodology and evidence quality](../../docs/research-methodology-and-evidence.md).

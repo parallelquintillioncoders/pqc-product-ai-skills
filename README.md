@@ -88,6 +88,10 @@ Create tests when the project plan is drafted—not only after the film is compl
 
 Every test must have a reproducible procedure, observable expected result, evidence, status, severity, owner, reviewer, and retest result. No unresolved blocker may pass the release gate.
 
+## Research method and evidence quality
+
+Use [research methodology and evidence quality](docs/research-methodology-and-evidence.md) for audience studies, screenings, surveys, source evaluation, participant safeguards, and AI-assisted research disclosure.
+
 ## Official references
 
 See [official references and maintenance](docs/official-references.md). It includes current starting points for CBFC, India DPDP Rules, BBFC, and FTC COPPA. Verify live requirements for each territory and release.

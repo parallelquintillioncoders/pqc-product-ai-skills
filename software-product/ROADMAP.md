@@ -14,6 +14,7 @@
 - Security, privacy, and compliance planning.
 - CI/CD, release, deployment, and operations.
 - Product analytics and continuous improvement.
+- Research methodology, evidence synthesis, source-quality controls, and AI-use disclosure.
 - Templates, docs, and sample acceptance tests.
 
 ## Release 2 — Platform-specific engineering packs

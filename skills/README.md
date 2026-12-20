@@ -21,3 +21,8 @@ Run the skills in order when starting a new project. Re-run relevant skills when
 ## Execution rule
 
 The audience, age, culture, safety, security, and rights skills are not one-time setup steps. Re-run them whenever relevant project facts change. The test-case skill runs at each milestone.
+
+
+## Research quality
+
+For audience and screening research, apply the shared [research methodology and evidence quality guide](../docs/research-methodology-and-evidence.md). It adds transparent sampling, provenance, triangulation, negative evidence, and AI-use disclosure to skills 01 and 11.

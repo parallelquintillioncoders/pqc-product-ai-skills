@@ -39,3 +39,22 @@ Comparing feature checklists only; copying competitors; treating online reviews 
 
 ## Human gate
 Product and commercial owners approve positioning and business assumptions.
+
+
+## Research rigor additions
+
+### Market sizing
+- Define the exact geography, customer type, use case, time period, buying unit, and monetisation model before sizing.
+- Use both top-down and bottom-up estimates where practical, then explain why they differ. A top-down estimate is a boundary check, not proof of reachable demand.
+- For bottom-up sizing, make the units explicit, for example: eligible organisations × realistic adoption rate × annual contract value, or addressable buyers × purchase frequency × average net revenue. Deduplicate customers and exclude segments that cannot be served.
+- Present TAM, SAM, and SOM as distinct quantities with definitions, formulas, assumptions, date, source, and sensitivity range. SOM must reflect actual distribution, competition, capacity, regulation, and sales constraints—not an arbitrary percentage of TAM.
+- Separate market revenue, user count, spend category, and the product's obtainable revenue. Never mix currencies, periods, geographies, or gross/net measures without adjustment.
+
+### Competitive evidence
+- Treat vendor claims as claims, not independent proof. Seek primary product documentation and observed product behaviour, then corroborate material claims with independent sources or customer evidence.
+- Save a dated evidence register. Pricing, feature availability, integrations, free tiers, usage limits, and compliance statements can change quickly; record the exact plan, country, billing period, tax treatment, and access date.
+- Include non-consumption, manual workflows, incumbents, internal builds, open-source options, and indirect substitutes.
+- Distinguish a feature gap from unmet customer demand. Verify the latter with users, win/loss evidence, procurement conversations, or observed behaviour.
+- Check research sponsorship, affiliate incentives, vendor relationships, and other conflicts of interest. Do not scrape or access data in ways that violate terms, privacy, access controls, or law.
+
+For full source evaluation, search logs, triangulation, confidence labels, and report structure, follow [Research Methodology and Evidence Synthesis](../15-research-methodology-and-evidence-synthesis/SKILL.md).

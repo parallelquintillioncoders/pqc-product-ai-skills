@@ -80,3 +80,18 @@ The catalog is not a universal compliance checklist. Product-specific tests must
 ## Product catalogue search (when applicable)
 
 Use the dedicated [product search test catalog](product-search-test-catalog.md) and [search QA skill](../skills/14-product-search-and-discovery/SKILL.md). It adds exact SKU/model/barcode, typo and synonym, typed attributes, variants/offers, facets/counts, sort, pagination, inventory/price freshness, autocomplete, tenant isolation, query injection, relevance regression, index rebuild, and latency tests.
+
+
+## Research quality and evidence controls
+
+| ID | Scenario | Expected result |
+|---|---|---|
+| RES-001 | Research starts without a decision question | Research plan is blocked until a decision and answerable question are stated. |
+| RES-002 | A time-sensitive competitor price is cited | Exact plan, region, currency, billing period, source URL, and access date are recorded. |
+| RES-003 | A convenience sample is used for a survey | Report labels the sample as non-probability and does not claim population representativeness. |
+| RES-004 | Qualitative study uses a fixed arbitrary participant count | Plan must justify coverage and theme saturation rather than rely on a universal count. |
+| RES-005 | Research finds contradictory evidence | Synthesis preserves disagreement and investigates context; it does not average or discard conflicts. |
+| RES-006 | AI generates synthetic survey responses or personas | Synthetic material is labelled and excluded from human sample counts and human-evidence claims. |
+| RES-007 | AI transcribes or codes participant material | Approved data handling, task disclosure, source verification, and human validation are recorded. |
+| RES-008 | Market-size estimate is presented | Formula, geography, time period, unit, assumptions, source dates, range, and reachable-market constraints are documented. |
+| RES-009 | A research claim has no traceable source | Claim is marked as unsupported/assumption or removed from the decision conclusion. |

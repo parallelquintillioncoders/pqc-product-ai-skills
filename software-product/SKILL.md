@@ -15,14 +15,15 @@ Use for a new web, mobile, desktop, SaaS, enterprise, API, internal, or AI-enabl
 - If information is missing, record an assumption and its validation method rather than inventing a fact.
 
 ## Phase 1 — Opportunity and discovery
-1. Complete templates/problem-brief.md.
-2. Define the problem, affected users, current alternatives, frequency, severity, and evidence.
-3. Run skill 01 Product discovery and skill 02 User research.
-4. Run skill 03 Market and competitor analysis when external alternatives or commercial viability matter.
-5. Document assumptions, risks, unknowns, and validation evidence.
-6. Define measurable problem and outcome metrics.
-7. Use skill 10 to create early discovery test cases.
-8. Stop or reframe if there is no evidence of a meaningful problem or a feasible path to value.
+1. Use skill 15 Research Methodology and Evidence Synthesis whenever a decision depends on uncertain external facts, user claims, market estimates, or secondary research. Define the question and protocol before collecting evidence; keep rapid scans distinct from systematic reviews.
+2. Complete templates/problem-brief.md.
+3. Define the problem, affected users, current alternatives, frequency, severity, and evidence.
+4. Run skill 01 Product discovery and skill 02 User research.
+5. Run skill 03 Market and competitor analysis when external alternatives or commercial viability matter.
+6. Document assumptions, risks, unknowns, source/sample limitations, contradictory evidence, and validation evidence.
+7. Define measurable problem and outcome metrics.
+8. Use skill 10 to create early discovery test cases.
+9. Stop or reframe if there is no evidence of a meaningful problem or a feasible path to value.
 
 ## Phase 2 — Product definition
 1. Complete templates/product-brief.md.

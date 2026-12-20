@@ -49,6 +49,11 @@ See skills/README.md.
 | 11 | Security, privacy, and compliance | Threat controls, data governance, and risk decisions |
 | 12 | DevOps, release, and operations | Reproducible builds, deployment, monitoring, and recovery |
 | 13 | Product analytics and continuous improvement | Evidence-led iteration and lifecycle maintenance |
+| 15 | Research methodology and evidence synthesis | Reproducible research, source appraisal, sampling, triangulation, AI disclosure, and decision memos |
+
+## Research methodology
+
+Use [Research Methodology and Evidence Synthesis](skills/15-research-methodology-and-evidence-synthesis/SKILL.md) for decision-critical desk research, literature reviews, user studies, surveys, market sizing, competitor intelligence, and mixed-method synthesis. Reusable evidence/search logs and synthesis templates are indexed in templates/README.md.
 
 ## Mandatory project artifacts
 
