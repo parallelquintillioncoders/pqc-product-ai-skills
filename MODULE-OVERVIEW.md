@@ -8,6 +8,10 @@ This page explains the complete product-development skill library in one place. 
 
 This is an iterative lifecycle, not a rigid waterfall. New evidence can send work back to discovery or design. The phases follow the widely used Discovery, Alpha, Beta, and Live pattern: learn before building, test possible solutions, build and improve a working service, then continue learning after launch.
 
+## Install the skills
+
+To install the complete library with one terminal command, see [Install all skills](INSTALL.md).
+
 ## 1. Lifecycle map
 
 | Stage | Modules used | What the team is trying to answer | Main output / handoff | Typical human lead |

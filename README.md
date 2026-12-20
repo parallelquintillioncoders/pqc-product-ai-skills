@@ -11,6 +11,22 @@ A practical, modular skill library for taking software products from an idea to 
 - **Templates:** [Reusable templates](templates/README.md) turn the skills into concrete project records.
 - **Reference docs:** [Documentation index](docs/README.md) explains the methods, quality gates, security, architecture, and operations.
 
+## Install all skills with one command
+
+Requires Node.js 22.20 or later. Run this from your project directory to install every product skill for the supported coding agents:
+
+```bash
+npx skills add parallelquintillioncoders/pqc-storytelling-media-ai-skills --all
+```
+
+This uses the currently active GitHub repository name. Once the requested rename to `pqc-product-ai-skills` is completed, the command becomes:
+
+```bash
+npx skills add parallelquintillioncoders/pqc-product-ai-skills --all
+```
+
+See [INSTALL.md](INSTALL.md) for project-wide vs global installation, selective installation, and verification. The CLI's `--all` option installs all skills from the repository to all detected agents without interactive selection.
+
 ## Product lifecycle at a glance
 
 | Stage | Modules | What happens | Main handoff |
