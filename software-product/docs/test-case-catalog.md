@@ -17,6 +17,7 @@ Use this catalog as a starting point. Adapt each test to actual requirements, pl
 | GATE-001 | Research Readiness Gate exists | Gate record contains question, scope, sources, limitations, counter-evidence, outcome, owner, and approvals |
 | GATE-002 | PRD baseline respects gate outcome | PRD baseline is blocked for CONDITIONAL PASS or HOLD/STOP; WAIVER is scoped and approved |
 | GATE-003 | Waiver is not misrepresented | Mandatory trigger and authoritative evidence are recorded; PRD states user demand is not validated by waiver |
+| GATE-004 | Gate scope matches PRD scope | Any material scope expansion, new user group, or changed assumption reopens discovery and requires gate review |
 | PRD-004 | Requirements have evidence basis | Each material requirement links to evidence ID, mandate, verified constraint, or labelled hypothesis |
 | PRD-005 | Unvalidated assumptions have owners | Hypotheses have risk, owner, validation activity, and target review point |
 

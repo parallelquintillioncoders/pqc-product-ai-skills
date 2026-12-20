@@ -146,3 +146,15 @@ A research package is decision-ready only when:
 
 ## Human gate
 The accountable product owner accepts the decision. Research involving sensitive personal data, minors, regulated products, or high-impact outcomes requires appropriate privacy, legal, domain, or ethics review.
+
+
+## Handoff to the Research Readiness Gate
+
+Research for a product decision is not complete when a summary has been written. It must be packaged for a decision:
+1. Complete the evidence register and synthesis.
+2. Identify which user groups, contexts, markets, and operational roles are represented and which are missing.
+3. State what the evidence supports, what it does not support, and the assumptions that remain.
+4. Link each conclusion to evidence IDs and preserve contradictory findings.
+5. Transfer the findings into [Research Readiness Gate](../../docs/research-readiness-gate.md) for product-owner review.
+
+The gate may PASS using credible existing evidence when new primary research is unnecessary. Do not manufacture interviews or use synthetic respondents to fill evidence gaps. When evidence is incomplete, use CONDITIONAL PASS for bounded validation or HOLD/STOP when the decision is not justified.

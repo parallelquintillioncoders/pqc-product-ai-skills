@@ -1,6 +1,8 @@
 # Software Product Template Index
 
 - [Problem brief](problem-brief.md): describe and validate the user problem.
+- [Research Readiness Gate](research-readiness-gate.md): approve evidence sufficiency before baselining a product PRD.
+- [Research gate example](../examples/research-gate-example.md): fictional PASS, CONDITIONAL PASS, and WAIVER scenarios.
 - [Product brief](product-brief.md): define vision, scope, constraints, and outcomes.
 - [User research plan](user-research-plan.md): plan ethical, decision-focused research.
 - [Research evidence register](research-evidence-register.md): track source provenance, quality, findings, counter-evidence, and confidence.

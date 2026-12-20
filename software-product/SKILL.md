@@ -30,14 +30,14 @@ Use for a new web, mobile, desktop, SaaS, enterprise, API, internal, or AI-enabl
 
 ## Phase 2 — Product definition
 **Entry rule:** the Research Readiness Gate must be PASS or have an approved, scoped WAIVER. A PRD shell may be started earlier, but it must remain explicitly draft and cannot be baselined, treated as validated scope, or used for implementation commitments.
-1. Complete templates/product-brief.md.
+1. Complete templates/product-brief.md within the gate-approved scope.
+2. Run skill 04 Requirements and PRD using the gate record, evidence register, and synthesis.
 3. Define user roles, permissions, workflows, functional requirements, non-functional requirements, data, integrations, failure states, and out-of-scope items.
 4. Prioritise with an explicit method and rationale; keep the MVP focused on the smallest valuable end-to-end workflow.
-5. Link each requirement to an acceptance criterion and test-case ID.
+5. Link each requirement to an evidence basis, an acceptance criterion, and test-case ID.
 6. Define measurable success, guardrail, and operational metrics.
-7. Trace every material requirement to one or more research evidence IDs, an authoritative obligation, a verified technical constraint, or a clearly labelled hypothesis with a validation plan.
-8. Confirm no material PRD requirement is presented as user-validated when its evidence is only stakeholder opinion, AI-generated content, or an untested assumption.
-9. Obtain product-owner approval of the Research Readiness Gate, requirements traceability, scope, and PRD baseline before detailed implementation planning.
+7. Confirm assumptions remain visible and have validation owners; do not present them as user-validated facts.
+8. Obtain product, engineering, QA, and relevant domain approvals for the PRD baseline before implementation planning.
 
 For catalogue-based products, run skill 14 Product Search and Discovery during requirements and architecture. Define catalogue identity/variants, query classes, exact identifier behaviour, facets, filters, ranking policy, freshness, analytics, and search-specific acceptance tests before implementation.
 
@@ -77,10 +77,10 @@ For catalogue-based products, run skill 14 Product Search and Discovery during r
 ## Phase 7 — Learn and improve
 1. Continue user research and evidence collection after launch; new user groups, workflows, support patterns, market changes, or contradictory outcomes can reopen discovery and the Research Readiness Gate.
 2. Run skill 13 Product analytics and continuous improvement.
-2. Review adoption, task success, retention where appropriate, quality, support load, costs, and user feedback.
-3. Separate correlation from causation; do not claim a feature caused an outcome without suitable evidence.
-4. Prioritise fixes and improvements against user value, risk, cost, and strategic fit.
-5. Re-run discovery when user needs, market, platform, or technology changes.
+3. Review adoption, task success, retention where appropriate, quality, support load, costs, and user feedback.
+4. Separate correlation from causation; do not claim a feature caused an outcome without suitable evidence.
+5. Prioritise fixes and improvements against user value, risk, cost, and strategic fit.
+6. Re-run discovery when user needs, market, platform, or technology changes.
 
 ## Required test milestones
 - Problem and opportunity validation.
@@ -99,8 +99,8 @@ Stop and escalate when there is unresolved critical security exposure, unauthori
 
 ## Required outputs
 - Product and problem brief.
-- Research evidence and user journey.
-- PRD, requirements traceability, and prioritised roadmap.
+- Research protocol, evidence register, findings synthesis, and Research Readiness Gate decision.
+- PRD, evidence-to-requirement traceability, and prioritised roadmap.
 - UX/UI specifications and accessibility checks.
 - Architecture decisions, data/API contracts, and threat model.
 - Implementation plan, code review evidence, and build pipeline.

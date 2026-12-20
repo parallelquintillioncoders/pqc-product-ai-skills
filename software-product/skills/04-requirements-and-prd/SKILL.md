@@ -13,24 +13,23 @@ Approved problem brief, completed Research Readiness Gate (PASS or approved scop
 A solution-committing PRD must not be baselined before the Research Readiness Gate is PASS or a documented, scoped WAIVER is approved. A CONDITIONAL PASS permits only bounded discovery or validation work. A WAIVER covers the mandatory reason for the work; it does not prove user demand, desirability, or product-market fit.
 
 ## Workflow
-1. Verify the gate outcome, scope, date, approvers, conditions, and any waiver. If the outcome is HOLD/STOP or CONDITIONAL PASS, stop PRD baselining and return to discovery/validation.
-2. State product vision, target users, problem, value proposition, and measurable outcome.
+1. Verify the Research Readiness Gate outcome, scope, date, approvers, conditions, and any waiver. If the outcome is HOLD/STOP or CONDITIONAL PASS, stop PRD baselining and return to discovery/validation.
+2. State product vision, target users, problem, value proposition, and measurable outcome within the gate-approved scope.
 3. Define scope, non-goals, assumptions, dependencies, constraints, and release boundaries.
 4. List actors, roles, permissions, entry points, and primary workflows. Include support/operations actors and edge users when the evidence shows they affect the end-to-end outcome.
-4. Write functional requirements using unique IDs and clear, atomic statements.
-5. Write non-functional requirements: performance, availability, reliability, scalability, accessibility, security, privacy, auditability, compatibility, maintainability, and cost.
-6. Specify data entities, ownership, sensitivity, retention, export, deletion, and migration requirements.
-7. Describe integrations and API contracts at the level known; mark unresolved technical decisions.
-8. Cover normal, empty, loading, error, timeout, offline, permission-denied, duplicate, retry, cancellation, and recovery states.
-9. Define business rules, validation, calculations, time zones, currencies, localisation, and edge cases.
-10. Prioritise with a declared method (for example Must/Should/Could/Won't) and rationale.
+5. Write functional requirements using unique IDs and clear, atomic statements.
+6. Write non-functional requirements: performance, availability, reliability, scalability, accessibility, security, privacy, auditability, compatibility, maintainability, and cost.
+7. Specify data entities, ownership, sensitivity, retention, export, deletion, and migration requirements.
+8. Describe integrations and API contracts at the level known; mark unresolved technical decisions.
+9. Cover normal, empty, loading, error, timeout, offline, permission-denied, duplicate, retry, cancellation, and recovery states.
+10. Define business rules, validation, calculations, time zones, currencies, localisation, and edge cases.
+11. Prioritise with a declared method (for example Must/Should/Could/Won't) and rationale.
 12. For every material requirement, record its evidence basis: research evidence ID(s), authoritative obligation/reference, verified technical constraint, or an explicitly unvalidated hypothesis. Identify the user group and finding it addresses. Do not describe stakeholder preference or generated personas as user evidence.
 13. Write acceptance criteria that can be observed and tested. Link each requirement to test IDs.
 14. Define analytics events and guardrail metrics without collecting unnecessary personal data.
 15. Review with users, product, design, engineering, QA, security, operations, and relevant domain experts. Where direct user review is not possible, record the limitation and the compensating validation plan.
 16. Recheck that the PRD scope remains within the approved gate. Material new claims, user groups, or solution assumptions reopen discovery.
 17. Baseline the approved PRD and manage changes through versioned decisions.
-
 ## Outputs
 Approved PRD, Research Readiness Gate reference, evidence-to-requirement traceability matrix, user stories, prioritised backlog, acceptance criteria, non-goals, and open decision log.
 

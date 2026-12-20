@@ -23,12 +23,14 @@ A modular skill system for discovering, planning, designing, building, testing, 
 ## Start here
 
 1. Read the master orchestration skill in SKILL.md.
-2. Fill in templates/problem-brief.md and templates/product-brief.md.
-3. Validate the problem before writing a large PRD.
-4. Build the PRD with measurable acceptance criteria.
-5. Create a test plan while requirements are being defined—not at the end.
-6. Review security, privacy, accessibility, architecture, and operational needs before implementation.
-7. Use specialist skills independently whenever a stage or review is needed.
+2. Write the problem brief without prescribing a solution.
+3. Plan and perform proportionate research using Skill 15 and the relevant discovery/user/market skills.
+4. Record sources, samples, limitations, counter-evidence, assumptions, and findings.
+5. Complete the Research Readiness Gate. Do not baseline a solution-committing PRD before PASS or a scoped mandatory-work WAIVER.
+6. Create the product brief and PRD only within the approved scope; link each material requirement to evidence, a mandate, a verified constraint, or a labelled hypothesis.
+7. Create a test plan while requirements are being defined—not at the end.
+8. Review security, privacy, accessibility, architecture, and operational needs before implementation.
+9. Continue research and validation throughout delivery and live operation.
 
 ## Specialist skills
 
@@ -60,7 +62,7 @@ Use [Research Methodology and Evidence Synthesis](skills/15-research-methodology
 
 ## Mandatory project artifacts
 
-Maintain a product brief, research evidence, PRD, user journeys, design references, architecture decisions, API/data contracts, risk register, test-case suite, deployment/rollback plan, analytics plan, and release approval. Not every product needs every artifact; mark irrelevant items as Not Applicable with a reason.
+Maintain a problem brief, research protocol, evidence register, synthesis, Research Readiness Gate decision, product brief, PRD, evidence-to-requirement traceability, user journeys, design references, architecture decisions, API/data contracts, risk register, test-case suite, deployment/rollback plan, analytics plan, and release approval. Not every product needs every artifact; mark irrelevant items as Not Applicable with a reason.
 
 ## Folder structure
 
