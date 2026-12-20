@@ -4,21 +4,21 @@ A modular skill system for discovering, planning, designing, building, testing, 
 
 **Core principle:** build the right product for a real user problem; make requirements testable; design security, privacy, accessibility, reliability, and maintainability into the product from the beginning.
 
-## Complete lifecycle
+## Understand the whole system first
 
-1. Opportunity discovery and problem validation.
-2. User research, personas, jobs-to-be-done, and journeys.
-3. Market, competitor, and solution validation.
-4. Requirements, PRD, scope, and prioritisation.
-5. UX, UI, design systems, and accessibility.
-6. Architecture, technology selection, and technical decisions.
-7. Data models, APIs, integrations, and platform boundaries.
-8. AI/automation feature design where relevant.
-9. Implementation, code quality, and engineering practices.
-10. Test cases, QA, automation, and release criteria.
-11. Security, privacy, compliance, and threat modelling.
-12. CI/CD, deployment, observability, and operations.
-13. Analytics, feedback, maintenance, and product evolution.
+**New here?** Start with the [Human-Friendly Module Overview](MODULE-OVERVIEW.md). It maps every module to the product lifecycle, explains the handoffs and Research Readiness Gate, and walks through one simple example from idea to live product.
+
+### Product journey at a glance
+
+| Stage | Modules | What happens | Output |
+|---|---|---|---|
+| Discover | 01, 02, 03, 15 | Understand users, problem, current process and alternatives | Problem brief + research evidence |
+| Decide | Research Readiness Gate | Decide whether evidence supports the proposed next step | PASS / CONDITIONAL / HOLD / WAIVER |
+| Shape / Alpha | 04, 05, 06, 07; 08/14 if relevant | Define scope, prototype experience and validate technical approach | Approved PRD + tested prototype |
+| Build / Beta | 09, 10, 11, 12 | Implement, test, secure and prepare release | Verified release candidate |
+| Live / Improve | 12, 13; 05/10/11 continue | Operate, measure outcomes and improve | Stable service + improvement backlog |
+
+See the [full module-by-module table](MODULE-OVERVIEW.md) for each module's purpose, question, output, ownership and an end-to-end example.
 
 ## Start here
 

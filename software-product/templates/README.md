@@ -1,5 +1,7 @@
 # Software Product Template Index
 
+For a high-level explanation of when each template is used, see the [Human-Friendly Module Overview](../MODULE-OVERVIEW.md).
+
 - [Problem brief](problem-brief.md): describe and validate the user problem.
 - [Research Readiness Gate](research-readiness-gate.md): approve evidence sufficiency before baselining a product PRD.
 - [Research gate example](../examples/research-gate-example.md): fictional PASS, CONDITIONAL PASS, and WAIVER scenarios.

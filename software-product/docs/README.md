@@ -1,5 +1,7 @@
 # Software Product Documentation Index
 
+- [Human-Friendly Module Overview](../MODULE-OVERVIEW.md): one-page lifecycle map, module-wise table, handoffs, roles, and example scenario.
+
 - [Research methodology and evidence quality](research-methodology-and-evidence.md): method selection, source appraisal, sampling, analysis, market research, and AI disclosure.
 
 - [Research Readiness Gate](research-readiness-gate.md): evidence-based decision before PRD baseline, with PASS/CONDITIONAL/HOLD/WAIVER outcomes.

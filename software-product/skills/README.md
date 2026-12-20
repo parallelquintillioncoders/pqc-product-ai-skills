@@ -1,6 +1,6 @@
 # Software Product Skill Index
 
-Use the master skill at the package root to sequence the product lifecycle. Skills are modular; run relevant ones independently for focused tasks, but do not skip required risk and test gates.
+Start with the [Human-Friendly Module Overview](../MODULE-OVERVIEW.md) if you need to understand the complete journey. Use the master skill at the package root to sequence the work. Skills are modular; run relevant ones independently for focused tasks, but do not skip required risk and test gates.
 
 | # | Skill | Main outcome |
 |---|---|---|

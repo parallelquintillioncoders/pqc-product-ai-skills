@@ -6,6 +6,10 @@ Coordinate the specialist skills to take a software product from an initial idea
 ## Trigger
 Use for a new web, mobile, desktop, SaaS, enterprise, API, internal, or AI-enabled software product, or for a major redesign or platform migration.
 
+## Human-readable map
+
+Before running this orchestration, see [MODULE-OVERVIEW.md](MODULE-OVERVIEW.md) for the phase map, module-wise responsibilities, human handoffs, optional modules, and a worked example.
+
 ## Operating rules
 - Solve a validated problem, not an assumed one.
 - Keep product, user, technical, security, and delivery decisions traceable.
