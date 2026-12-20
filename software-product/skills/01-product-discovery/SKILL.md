@@ -1,0 +1,41 @@
+# Skill 01 — Product discovery and problem validation
+
+## Purpose
+Determine whether a meaningful user problem exists, who experiences it, how they handle it today, and whether the team can create a valuable and feasible solution.
+
+## Trigger
+Use before committing to a product concept, major feature, redesign, or new market.
+
+## Inputs
+Initial idea, founder/stakeholder context, known users, existing workflow, constraints, and any research already performed.
+
+## Workflow
+1. Rewrite the idea as a problem statement without prescribing a solution.
+2. Identify the user group, context, trigger, current behaviour, pain, frequency, severity, and consequences.
+3. Separate facts from hypotheses. Create assumptions about the user, problem, solution, feasibility, distribution, and business model.
+4. Gather evidence through interviews, observation, workflow review, support tickets, opt-in surveys, or credible secondary research.
+5. Ask about recent actual behaviour rather than hypothetical willingness to buy.
+6. Map current alternatives: manual process, spreadsheets, competitors, internal tools, or doing nothing.
+7. Estimate the cost of the problem using defensible measures such as time, errors, risk, lost revenue, or friction. Label estimates and assumptions.
+8. Assess desirability, feasibility, viability, accessibility, security, and operational constraints.
+9. Form a narrow value hypothesis and test it using a prototype, concierge test, workflow simulation, or pilot.
+10. Define success and stop conditions before running the experiment.
+11. Summarise evidence, sample limitations, counter-evidence, and unresolved risk.
+12. Decide: proceed, revise, investigate further, or stop. Record the rationale.
+
+## Outputs
+Problem brief, assumption register, evidence log, current-state workflow, value hypothesis, experiment plan, and decision record.
+
+## Acceptance checks
+- Problem is described independently from the proposed solution.
+- Evidence comes from relevant users or credible data.
+- The team understands current alternatives and why they are insufficient.
+- At least one disconfirming hypothesis is considered.
+- Success criteria and stop conditions are defined before testing.
+- Product owner approves the decision.
+
+## Common failures
+Building a feature before validating demand; asking leading questions; treating compliments as buying intent; using market size as proof of a specific problem; ignoring non-users and drop-offs.
+
+## Human gate
+Product owner or accountable business lead accepts the evidence and makes the investment decision.
