@@ -1,3 +1,8 @@
+---
+name: 02-user-research-and-personas
+description: Research user goals, tasks, contexts, needs, constraints, and journeys. Use when planning interviews, observation, surveys, usability research, personas, behavioural segments, or user-centred product decisions.
+---
+
 # Skill 02 — User research, personas, and journeys
 
 ## Purpose

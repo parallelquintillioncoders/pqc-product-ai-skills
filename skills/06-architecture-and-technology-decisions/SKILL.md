@@ -1,3 +1,8 @@
+---
+name: 06-architecture-and-technology-decisions
+description: Choose and document software architecture, platforms, technology, and system boundaries. Use when planning a new product, evaluating technical options, scaling, or making significant engineering decisions.
+---
+
 # Skill 06 — Software architecture and technology decisions
 
 ## Purpose

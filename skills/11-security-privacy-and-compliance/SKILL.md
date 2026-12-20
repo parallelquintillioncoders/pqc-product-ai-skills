@@ -1,3 +1,8 @@
+---
+name: 11-security-privacy-and-compliance
+description: Assess and reduce product security, privacy, data-protection, and compliance risks. Use when designing authentication, authorization, data processing, integrations, threat models, or regulated workflows.
+---
+
 # Skill 11 — Security, privacy, and compliance engineering
 
 ## Purpose

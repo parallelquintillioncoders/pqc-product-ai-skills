@@ -1,3 +1,8 @@
+---
+name: 05-ux-ui-and-accessibility
+description: Design product workflows, interfaces, interaction states, responsive layouts, and accessible experiences. Use when creating user journeys, wireframes, prototypes, design systems, or reviewing usability and accessibility.
+---
+
 # Skill 05 — UX/UI design and accessibility
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: 04-requirements-and-prd
+description: Convert validated problems and approved research into testable product scope, functional and non-functional requirements, acceptance criteria, and a PRD. Use before product implementation or major feature planning.
+---
+
 # Skill 04 — Product requirements and PRD
 
 ## Purpose

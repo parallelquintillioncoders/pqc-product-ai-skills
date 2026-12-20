@@ -1,3 +1,8 @@
+---
+name: 01-product-discovery
+description: Validate whether a meaningful user problem exists, understand current behaviours and alternatives, and decide whether to proceed. Use before committing to a new product, feature, redesign, or market.
+---
+
 # Skill 01 — Product discovery and problem validation
 
 ## Purpose

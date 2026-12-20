@@ -1,3 +1,8 @@
+---
+name: 10-test-cases-and-qa
+description: Create and execute test cases for functional, integration, regression, usability, accessibility, performance, and release quality. Use from requirements planning through production verification.
+---
+
 # Skill 10 — Test-case design and quality assurance
 
 ## Purpose

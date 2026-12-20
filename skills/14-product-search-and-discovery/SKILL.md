@@ -1,3 +1,8 @@
+---
+name: 14-product-search-and-discovery
+description: Design and improve product-catalogue search, query understanding, autocomplete, relevance ranking, facets, filters, inventory freshness, analytics, and search QA. Use for e-commerce, marketplaces, B2B catalogues, spare parts, distributors, or internal inventory systems.
+---
+
 # Skill 14 — Product Search and Product Discovery
 
 ## Purpose

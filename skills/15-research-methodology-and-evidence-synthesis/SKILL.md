@@ -1,3 +1,8 @@
+---
+name: 15-research-methodology-and-evidence-synthesis
+description: Plan and evaluate decision-grade research, source quality, sampling, interviews, surveys, literature reviews, market research, competitor evidence, mixed-method synthesis, and AI-assisted analysis. Use whenever product decisions depend on uncertain claims or external/user evidence.
+---
+
 # Skill 15 — Research methodology and evidence synthesis
 
 ## Purpose

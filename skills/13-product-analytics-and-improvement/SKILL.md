@@ -1,3 +1,8 @@
+---
+name: 13-product-analytics-and-improvement
+description: Measure product outcomes, adoption, task success, reliability, and user feedback. Use after launch or when prioritising product improvements and validating outcomes.
+---
+
 # Skill 13 — Product analytics and continuous improvement
 
 ## Purpose

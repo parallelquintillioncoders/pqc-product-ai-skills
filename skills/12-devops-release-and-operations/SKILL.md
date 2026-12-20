@@ -1,3 +1,8 @@
+---
+name: 12-devops-release-and-operations
+description: Plan CI/CD, infrastructure, deployment, monitoring, incident response, backup, rollback, and operations. Use when shipping, operating, or recovering a software product.
+---
+
 # Skill 12 — DevOps, release, deployment, and operations
 
 ## Purpose

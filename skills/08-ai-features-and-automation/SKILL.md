@@ -1,3 +1,8 @@
+---
+name: 08-ai-features-and-automation
+description: Design AI and automation features with measurable value, evaluation, human oversight, permission boundaries, and safe fallbacks. Use when a product feature includes LLMs, agents, RAG, or automated decisions.
+---
+
 # Skill 08 — AI features and automation
 
 ## Purpose

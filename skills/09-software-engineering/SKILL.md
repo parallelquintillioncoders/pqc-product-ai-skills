@@ -1,3 +1,8 @@
+---
+name: 09-software-engineering
+description: Implement maintainable, secure, reviewable software in small increments. Use when writing or reviewing application code, integrating services, refactoring, or preparing a build.
+---
+
 # Skill 09 — Software engineering and implementation
 
 ## Purpose

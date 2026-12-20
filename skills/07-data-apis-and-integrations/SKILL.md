@@ -1,3 +1,8 @@
+---
+name: 07-data-apis-and-integrations
+description: Design data models, ownership, APIs, integrations, synchronisation, validation, and migrations. Use when systems exchange data, define contracts, or manage product information.
+---
+
 # Skill 07 — Data models, APIs, and integrations
 
 ## Purpose

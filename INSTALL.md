@@ -47,7 +47,7 @@ npx skills list
 For example, install the product discovery and research methodology skills:
 
 ```bash
-npx skills add parallelquintillioncoders/pqc-storytelling-media-ai-skills --skill product-discovery --skill research-methodology-and-evidence-synthesis
+npx skills add parallelquintillioncoders/pqc-storytelling-media-ai-skills --skill 01-product-discovery --skill 15-research-methodology-and-evidence-synthesis
 ```
 
 The CLI discovers skills from the repository's `skills/<skill-name>/SKILL.md` folders. The human documentation (README and MODULE-OVERVIEW) explains the library; the detailed `SKILL.md` files are the agent instructions.

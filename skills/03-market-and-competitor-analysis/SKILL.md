@@ -1,3 +1,8 @@
+---
+name: 03-market-and-competitor-analysis
+description: Research markets, competitors, substitutes, pricing, positioning, and adoption barriers. Use when validating commercial opportunity, comparing alternatives, sizing a market, or defining product differentiation.
+---
+
 # Skill 03 — Market, alternatives, and competitor analysis
 
 ## Purpose
