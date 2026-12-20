@@ -8,7 +8,17 @@ Use this catalog as a starting point. Adapt each test to actual requirements, pl
 | DISC-001 | Problem is validated | Research notes identify user, context, frequency, severity, and current workaround |
 | DISC-002 | Assumptions are visible | Assumption register includes validation method and confidence |
 | DISC-003 | Success/stop criteria exist | Experiment plan states measurable thresholds before testing |
+| DISC-004 | Research readiness is reviewed | Research Readiness Gate records outcome, evidence, limitations, conditions, and decision owner |
 | PROD-001 | Outcome is measurable | Product brief links user outcomes to business and guardrail metrics |
+
+## Research Readiness Gate and PRD traceability
+| ID | Check | Expected evidence |
+|---|---|---|
+| GATE-001 | Research Readiness Gate exists | Gate record contains question, scope, sources, limitations, counter-evidence, outcome, owner, and approvals |
+| GATE-002 | PRD baseline respects gate outcome | PRD baseline is blocked for CONDITIONAL PASS or HOLD/STOP; WAIVER is scoped and approved |
+| GATE-003 | Waiver is not misrepresented | Mandatory trigger and authoritative evidence are recorded; PRD states user demand is not validated by waiver |
+| PRD-004 | Requirements have evidence basis | Each material requirement links to evidence ID, mandate, verified constraint, or labelled hypothesis |
+| PRD-005 | Unvalidated assumptions have owners | Hypotheses have risk, owner, validation activity, and target review point |
 
 ## Requirements and UX
 | ID | Check | Expected evidence |

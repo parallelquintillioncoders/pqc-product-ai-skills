@@ -52,9 +52,11 @@ See skills/README.md.
 | 14 | Product search and discovery | Product catalogue search, relevance, ranking, facets, and search QA |
 | 15 | Research methodology and evidence synthesis | Reproducible research, source appraisal, sampling, triangulation, AI disclosure, and decision memos |
 
-## Research methodology
+## Mandatory research-to-PRD gate
 
-Use [Research Methodology and Evidence Synthesis](skills/15-research-methodology-and-evidence-synthesis/SKILL.md) for decision-critical desk research, literature reviews, user studies, surveys, market sizing, competitor intelligence, and mixed-method synthesis. Reusable evidence/search logs and synthesis templates are indexed in templates/README.md.
+A product PRD must not be baselined until the [Research Readiness Gate](docs/research-readiness-gate.md) is PASS or a scoped mandatory-work WAIVER is approved. CONDITIONAL PASS permits bounded discovery/prototyping only; HOLD/STOP prevents solution commitment. Each material PRD requirement must trace to evidence, an authoritative mandate, a verified technical constraint, or an explicitly unvalidated hypothesis with a validation plan. The gate does not demand a fixed number of interviews: existing credible research, analytics, support records, and external evidence can count when they answer the decision.
+
+Use [Research Methodology and Evidence Synthesis](skills/15-research-methodology-and-evidence-synthesis/SKILL.md) for decision-critical desk research, literature reviews, user studies, surveys, market sizing, competitor intelligence, and mixed-method synthesis. Reusable evidence/search logs, gate records, and synthesis templates are indexed in templates/README.md.
 
 ## Mandatory project artifacts
 

@@ -1,10 +1,12 @@
 # Quality Gates
 
-## Gate 1 — Discovery
-Problem and target user are defined; evidence and uncertainty are visible; a validation experiment and success/stop criteria exist.
+## Gate 1 — Discovery and research readiness
+Problem and target user/context are defined independently of a proposed solution. Current behaviours and alternatives are understood. Evidence provenance, dates, method/sample quality, limitations, missing user groups, counter-evidence, uncertainty, and decision criteria are visible. The completed Research Readiness Gate records PASS, CONDITIONAL PASS, HOLD/STOP, or a scoped WAIVER.
+
+A solution-committing PRD may be baselined only after PASS or an approved, scoped WAIVER. CONDITIONAL PASS permits only bounded validation work. A WAIVER is not evidence of user demand or product-market fit.
 
 ## Gate 2 — PRD
-Scope, actors, workflows, requirements, non-goals, data lifecycle, constraints, and measurable acceptance criteria are approved.
+The approved gate scope is respected. Every material requirement links to evidence, an authoritative mandate, a verified technical constraint, or a labelled hypothesis with owner and validation plan. Scope, actors, workflows, non-goals, data lifecycle, constraints, measurable acceptance criteria, and test traceability are approved.
 
 ## Gate 3 — Design and architecture
 Primary workflows are prototyped; accessibility is reviewed; architecture, API/data boundaries, security risks, and operations are understood.

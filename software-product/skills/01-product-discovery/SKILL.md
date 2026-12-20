@@ -24,9 +24,10 @@ Initial idea, founder/stakeholder context, known users, existing workflow, const
 12. Seek disconfirming evidence and include non-users, drop-offs, failed attempts, and status-quo users where relevant.
 13. Summarise evidence, sample limitations, counter-evidence, confidence, and unresolved risk.
 14. Decide: proceed, revise, investigate further, or stop. Record the rationale and the evidence that would change the decision.
+15. Complete the Research Readiness Gate. A discovery conclusion is not an approved product commitment until the gate decision and accountable owner are recorded.
 
 ## Outputs
-Problem brief, assumption register, evidence log, current-state workflow, value hypothesis, experiment plan, and decision record.
+Problem brief, assumption register, evidence log, current-state workflow, value hypothesis, experiment plan, decision record, and completed Research Readiness Gate.
 
 ## Acceptance checks
 - Problem is described independently from the proposed solution.
@@ -35,10 +36,16 @@ Problem brief, assumption register, evidence log, current-state workflow, value 
 - The team understands current alternatives and why they are insufficient.
 - At least one disconfirming hypothesis is considered.
 - Success criteria and stop conditions are defined before testing.
-- Product owner approves the decision.
+- Research Readiness Gate has an explicit outcome and supporting evidence IDs.
+- Product owner approves the gate decision and any waiver or follow-up conditions.
 
 ## Common failures
 Building a feature before validating demand; asking leading questions; treating compliments as buying intent; using market size as proof of a specific problem; ignoring non-users and drop-offs.
 
 ## Human gate
 Product owner or accountable business lead accepts the evidence and makes the investment decision.
+
+
+## Handoff rule
+
+Do not pass a solution pitch directly into PRD writing. Pass the problem brief, evidence register, research synthesis, unresolved assumptions, and Research Readiness Gate. The next phase may define a product scope only within what the evidence and gate decision support.

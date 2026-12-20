@@ -7,6 +7,15 @@
 - Target users and buyers:
 - Target territories/languages:
 
+## Research readiness
+- Research Readiness Gate ID and link:
+- Gate outcome: PASS / CONDITIONAL PASS / HOLD-STOP / WAIVER
+- Gate-approved scope:
+- Key evidence IDs:
+- User groups not yet represented:
+- Open assumptions and owners:
+- Evidence conditions before PRD baseline:
+
 ## Vision and value
 - Problem statement:
 - Value proposition:
@@ -42,4 +51,5 @@
 - Assumptions:
 - Open questions:
 - Decision owners:
-- Approval/date:
+- Research gate approved by / date:
+- Product brief approved by / date:
