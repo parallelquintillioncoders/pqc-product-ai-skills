@@ -1,51 +1,50 @@
-# Roadmap
+# Software Product Skills Roadmap
 
-## Release 1 — Audience and production foundation
+## Release 1 — Product foundation
+- Product discovery and problem validation.
+- User research, personas, jobs-to-be-done, and journeys.
+- Market and competitor analysis.
+- Requirements, PRD, user stories, and prioritisation.
+- UX/UI and accessibility.
+- Architecture and technology decisions.
+- Data models, APIs, and integrations.
+- AI feature design and evaluation.
+- Software engineering and implementation.
+- Test-case design and QA.
+- Security, privacy, and compliance planning.
+- CI/CD, release, deployment, and operations.
+- Product analytics and continuous improvement.
+- Research methodology, evidence synthesis, source-quality controls, and AI-use disclosure.
+- Templates, docs, and sample acceptance tests.
 
-**Implemented on branch:** pqc-storytelling-media-ai-skills
+## Release 2 — Platform-specific engineering packs
+- Android and iOS.
+- Kotlin Multiplatform and Compose Multiplatform.
+- Web frontend and backend.
+- Desktop apps for Windows, macOS, and Linux.
+- Cloud infrastructure, containers, and serverless.
+- Database performance and data engineering.
+- Enterprise identity, SSO, RBAC, and audit trails.
 
-- Master project-orchestration skill.
-- Audience intelligence and evidence-based profiles.
-- Life-stage planning from early childhood through older adulthood.
-- Age/content suitability and classification planning.
-- Ethical emotional design, suspense, adrenaline peaks, and recovery.
-- Cultural, religious, environmental, and representation review.
-- Sensitive-topic and harm-prevention workflow.
-- Story architecture, character/world bible, and screenwriting.
-- Animation/visual storytelling and action/stunt-aware design.
-- Audience testing and feedback.
-- Test-case design and milestone quality gates.
-- Production security, privacy, consent, rights, and provenance.
-- Project templates, test catalogue, and example test suite.
-- Official reference links and maintenance record.
+## Release 3 — Advanced product domains
+- Multi-tenant SaaS and subscription billing.
+- Payments, reconciliation, and financial controls.
+- Healthcare and other regulated workflows.
+- Offline-first and synchronisation.
+- Real-time systems, messaging, and collaboration.
+- AI agents, RAG, model evaluation, and human oversight.
 
-## Release 2 — Deeper craft modules
-
-- Genre-specific story engines: thriller, comedy, romance, drama, mystery, adventure, horror, documentary, and family.
-- Episodic series architecture and season arcs.
-- Dialogue polish, subtext, comedy timing, and multilingual scripts.
-- Shot design, editing rhythm, sound design, music cues, and visual continuity.
-- Documentary research, interview integrity, and reenactment disclosures.
-
-## Release 3 — Production operations
-
-- Script breakdown, shot lists, asset lists, production schedules, and budget assumptions.
-- Animation pipeline, character sheets, rigging/shot continuity, and version control.
-- Localization, subtitles, dubbing, audio description, and accessibility review.
-- Secure collaboration and release packaging.
-
-## Release 4 — Evaluation and automation
-
-- Structured audience-testing protocols.
-- Automated continuity, format, metadata, and asset checks.
-- Risk-based test selection and evidence reports.
-- Human approval workflow and release audit trail.
+## Release 4 — Automation and governance
+- Requirements-to-test traceability automation.
+- CI policy gates and software supply-chain checks.
+- Release evidence packs and audit logs.
+- Incident drills, SLOs, and operational maturity scoring.
+- Multi-agent product delivery with permission boundaries.
 
 ## Definition of done
+A skill requires purpose, trigger, inputs, workflow, outputs, observable acceptance criteria, failure modes, and human gates. A project is not release-ready because it compiles; it must meet its requirements and pass applicable quality, security, privacy, accessibility, operational, and business acceptance tests.
 
-A skill is not complete because it contains prompts. It must define purpose, inputs, workflow, outputs, observable acceptance criteria, failure modes, safety/rights checks, and human sign-off. A project is not release-ready until applicable test cases pass or receive an explicitly documented, authorised exception.
 
+## Optional specialist pack — Product catalogue search
 
-## Additional package — Software product lifecycle
-
-A separate software-product/ package has been added with 13 specialist skills, reusable PRD/research/architecture/QA/release templates, security and accessibility guidance, AI feature evaluation, and milestone test cases. See software-product/ROADMAP.md for its independent roadmap.
+**Foundation implemented:** Product Search and Discovery skill, architecture/relevance/analytics/security guides, product-search test catalogue, catalogue/API/relevance/synonym/event templates, and example test cases. Future extensions can add engine-specific implementation packs and domain presets.

@@ -1,30 +1,24 @@
-# Contributing
+# Contributing to Software Product Skills
 
-## Skill quality standard
+## Skill format
+Every skill must define purpose and trigger, required inputs and assumptions, an ordered workflow, outputs and handoff artifacts, observable acceptance criteria, common failure modes, relevant security/privacy/accessibility/reliability/compliance concerns, and human approval requirements.
 
-Every new skill must include:
-- Purpose and trigger.
-- Required inputs and assumptions.
-- Ordered workflow with practical decision points.
-- Concrete outputs.
-- Observable acceptance checks.
-- Common failure modes.
-- Safety, privacy, cultural, rights, and accessibility considerations where relevant.
-- Human approval requirements.
-- Examples or templates when they materially improve use.
+## Content quality
+- Prefer concrete engineering practices over generic prompts.
+- Distinguish user evidence, assumptions, decisions, and opinion.
+- Do not invent APIs, benchmarks, laws, certifications, or vendor capabilities.
+- Use current official documentation for platform-specific guidance.
+- Document trade-offs and known limitations.
+- Never include credentials, private keys, real personal information, or production data in examples.
+- Ensure generated code, libraries, and assets receive licence and security review.
 
-## Content standard
-- Be specific and usable; avoid prompt-only files and generic motivational advice.
-- Distinguish evidence, interpretation, assumptions, and opinion.
-- Never invent research, legal requirements, ratings, licences, or platform policies.
-- Link official sources and record when they were last checked.
-- Do not imitate a living creator or reproduce protected characters, scripts, scenes, or dialogue.
-- Do not add operational instructions for real-world harm.
-- Do not use sensitive identity or vulnerability profiles for manipulative targeting.
-- Keep human editorial, safety, legal, privacy, and production accountability explicit.
-
-## Test standard
-A change to any skill or template must be checked against the test-case design skill. If a change affects age suitability, sensitive content, culture, rights, privacy, security, or action safety, update the corresponding test catalogue.
+## Testing expectations
+Changes to requirements, architecture, code, dependencies, infrastructure, or data flows should identify affected test cases. Update templates and the test catalog when a new risk or requirement class is introduced.
 
 ## Review
-At least one reviewer other than the author should examine changes involving child audiences, sensitive topics, religious/cultural portrayal, synthetic likeness/voice, security, or rights before release.
+Security, privacy, child-data, payment, healthcare, identity, or other regulated/high-impact workflows require review by a suitably qualified human. AI-generated guidance cannot provide legal or security certification.
+
+
+## Research-content requirements
+
+Research-related skills and examples must state the research question, decision context, source/method provenance, dates, sample or population, limitations, contradictory evidence, and human review. Do not present generated participants, synthetic responses, invented citations, or vendor claims as independent evidence. If AI assists with collection or processing, explain the task and human validation. Update evidence/search/synthesis templates when research requirements change.

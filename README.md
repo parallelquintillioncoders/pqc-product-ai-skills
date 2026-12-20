@@ -1,115 +1,94 @@
-# PQC Storytelling & Screen Media AI Skills
+# PQC Product AI Skills
 
-A structured AI skill library for developing audiences, stories, animation, films, series, screenplays, action sequences, and complete screen-media projects.
+A practical, modular skill library for taking software products from an idea to validated scope, design, engineering, launch, and continuous improvement.
 
-**Principle:** understand the audience without exploiting them; create emotional impact without avoidable harm; use AI as a production assistant while humans remain accountable for creative, safety, rights, and release decisions.
-
-## Keep this separate from eBooks
-
-The eBook repository is book-focused. This package addresses time-based media: story, image, sound, performance, editing, animation, action, age suitability, cultural context, production security, and release QA. It is designed to be moved into its own repository.
+**Human-first documentation. Agent-ready instructions. Evidence before commitment.**
 
 ## Start here
 
-1. Read the [master orchestration skill](SKILL.md).
-2. Complete the [project brief](templates/project-brief.md).
-3. Research the audience with the [audience intelligence skill](skills/01-audience-intelligence/SKILL.md) and [audience profile](templates/audience-profile.md).
-4. Review [life-stage audience planning](docs/life-stage-audience-planning.md), including children, teens, adults, and older adults.
-5. Set age/content expectations using the [age and content skill](skills/02-age-and-content-fit/SKILL.md).
-6. Plan the emotional arc with the [emotional design skill](skills/03-emotional-design-and-suspense/SKILL.md) and [emotional arc map](templates/emotional-arc-map.md).
-7. Build the story, characters, script, animation, and action using the skill index.
-8. Create test cases at plan stage and execute them at every milestone with the [test-case skill](skills/12-test-cases-and-quality-gates/SKILL.md).
+- **Human guide:** [Module Overview](MODULE-OVERVIEW.md) explains the whole process, all 15 modules, ownership, handoffs, gates, and a worked example.
+- **AI agent guide:** [Master SKILL.md](SKILL.md) orchestrates the complete product lifecycle.
+- **Templates:** [Reusable templates](templates/README.md) turn the skills into concrete project records.
+- **Reference docs:** [Documentation index](docs/README.md) explains the methods, quality gates, security, architecture, and operations.
 
-## Skill index
+## Product lifecycle at a glance
 
-See the full [skill index](skills/README.md).
+| Stage | Modules | What happens | Main handoff |
+|---|---|---|---|
+| **1. Discover** | 01, 02, 03, 15 | Understand the problem, users, current workflows, alternatives, and evidence | Problem brief + research evidence |
+| **2. Decide** | Research Readiness Gate | Decide whether the evidence supports the proposed next step | PASS / CONDITIONAL PASS / HOLD-STOP / WAIVER |
+| **3. Shape & prototype** | 04, 05, 06, 07; 08/14 when relevant | Define scope, test the experience, and validate the technical approach | Approved PRD + prototype + architecture decisions |
+| **4. Build & verify** | 09, 10, 11, 12 | Implement, test, secure, and prepare the release | Verified release candidate |
+| **5. Launch & improve** | 12, 13; 05/10/11 continue as needed | Operate, measure user outcomes, and prioritise improvements | Live service + improvement backlog |
 
-| # | Skill area | Purpose |
+The stages are iterative. Research continues after discovery, and new evidence can reopen earlier decisions.
+
+## The 15 modules in plain language
+
+| # | Module | Human understanding | Detailed agent instruction |
+|---|---|---|---|
+| 01 | Product Discovery | Is this a real problem worth solving? | [SKILL.md](skills/01-product-discovery/SKILL.md) |
+| 02 | User Research | Who are the users, and how do they work today? | [SKILL.md](skills/02-user-research-and-personas/SKILL.md) |
+| 03 | Market & Competitor Analysis | What alternatives exist, and why would users switch? | [SKILL.md](skills/03-market-and-competitor-analysis/SKILL.md) |
+| 04 | Requirements & PRD | What exactly should be built, and how will it be accepted? | [SKILL.md](skills/04-requirements-and-prd/SKILL.md) |
+| 05 | UX/UI & Accessibility | How should people complete tasks easily and accessibly? | [SKILL.md](skills/05-ux-ui-and-accessibility/SKILL.md) |
+| 06 | Architecture & Technology | What system design fits the product constraints? | [SKILL.md](skills/06-architecture-and-technology-decisions/SKILL.md) |
+| 07 | Data, APIs & Integrations | What information is managed, and how do systems connect? | [SKILL.md](skills/07-data-apis-and-integrations/SKILL.md) |
+| 08 | AI Features & Automation | Where does AI add value, and how is it controlled? | [SKILL.md](skills/08-ai-features-and-automation/SKILL.md) |
+| 09 | Software Engineering | How should the product be implemented and maintained? | [SKILL.md](skills/09-software-engineering/SKILL.md) |
+| 10 | Test Cases & QA | What can fail, and what proves it works? | [SKILL.md](skills/10-test-cases-and-qa/SKILL.md) |
+| 11 | Security, Privacy & Compliance | How are users, data, and the business protected? | [SKILL.md](skills/11-security-privacy-and-compliance/SKILL.md) |
+| 12 | DevOps & Operations | How is the product deployed, monitored, and recovered? | [SKILL.md](skills/12-devops-release-and-operations/SKILL.md) |
+| 13 | Analytics & Improvement | Are users getting the intended outcome? | [SKILL.md](skills/13-product-analytics-and-improvement/SKILL.md) |
+| 14 | Product Search & Discovery | Can users find the right catalogue item? | [SKILL.md](skills/14-product-search-and-discovery/SKILL.md) |
+| 15 | Research Methodology | Are the research methods and evidence trustworthy? | [SKILL.md](skills/15-research-methodology-and-evidence-synthesis/SKILL.md) |
+
+Modules 08 and 14 are conditional: use them when the product needs AI/automation or catalogue search. Security, privacy, accessibility, QA, research, and operations are cross-cutting disciplines—not last-minute tasks.
+
+## The Research Readiness Gate
+
+A solution-committing PRD must not be baselined until the gate is approved.
+
+| Result | Meaning |
+|---|---|
+| **PASS** | Evidence is sufficient for the stated scope |
+| **CONDITIONAL PASS** | Only bounded discovery or validation may continue |
+| **HOLD / STOP** | Reframe, investigate further, pause, or stop |
+| **WAIVER** | Proceed only with a documented mandatory scope; this does not prove user demand |
+
+Read the [gate policy](docs/research-readiness-gate.md) and use the [gate template](templates/research-readiness-gate.md).
+
+## How humans and AI agents should use this repository
+
+| Audience | Start with | Then use |
 |---|---|---|
-| 01 | Audience intelligence | Age/life-stage context, motivations, likes/dislikes, viewing habits, preferences, and boundaries |
-| 02 | Age and content fit | Developmental suitability and territory-specific classification planning |
-| 03 | Emotional design and suspense | Curiosity, tension, adrenaline spikes, surprise, recovery, and payoff |
-| 04 | Culture, religion, and representation | Context, lived experience, setting, accuracy, and sensitivity |
-| 05 | Content safety | Sensitive topics, harmful portrayals, and imitation risk |
-| 06 | Story architecture | Premise, genre promise, stakes, beat sheet, and narrative structure |
-| 07 | Character and world bible | Character arcs, world rules, relationships, and continuity |
-| 08 | Screenwriting and dialogue | Scenes, action lines, dialogue, subtext, and revisions |
-| 09 | Animation and visual storytelling | Visual direction, storyboards, animatics, continuity, and accessibility |
-| 10 | Action and stunt design | Dramatic action, safe specialist handoffs, and consequences |
-| 11 | Audience testing | Voluntary screening, feedback, and revision |
-| 12 | Test cases and quality gates | Plan checks, milestone testing, evidence, defects, and release gates |
-| 13 | Production security and rights | Privacy, vendor review, access control, consent, provenance, and rights |
+| Founder / product owner | This README + [Module Overview](MODULE-OVERVIEW.md) | Problem brief, evidence, gate, product brief, PRD |
+| Product manager / business analyst | [Module Overview](MODULE-OVERVIEW.md) | Skills 01–04, 13, 15 and their templates |
+| Designer / architect / developer / QA | Relevant module in the table above | Its SKILL.md, related docs, templates, and test cases |
+| AI agent | [Master SKILL.md](SKILL.md) | Relevant specialist SKILL.md files and required human gates |
 
-## What the audience model captures
+**For AI agents:** use SKILL.md files as the operational instructions. Use README and MODULE-OVERVIEW for human context and navigation. Do not treat a module summary as a substitute for its detailed skill, and do not claim approvals, research findings, test passes, or compliance without evidence.
 
-For each useful audience segment, research:
-- Age/life-stage and legal context, without assuming age determines taste.
-- Viewing context, platform, language, and accessibility needs.
-- Genre expectations, interests, motivations, hopes, and aspirations.
-- Likes, dislikes, preferred tone, humour, pace, character types, and storytelling patterns.
-- Cultural, religious, social, historical, and environmental context relevant to the story.
-- Content boundaries and sensitive themes voluntarily identified by participants.
-- Emotional experience: curiosity, anticipation, suspense, fear, excitement, empathy, relief, humour, and reflection.
+## Repository structure
 
-Research must distinguish evidence from assumptions. Do not infer sensitive attributes or build individual vulnerability profiles to target fear, shame, outrage, or engagement.
+- `SKILL.md` — master AI-agent orchestration for the software product lifecycle.
+- `skills/` — 15 detailed specialist AI-agent skills.
+- `MODULE-OVERVIEW.md` — human-friendly end-to-end map and worked scenario.
+- `docs/` — methods, quality gates, research, architecture, security, search, and operations.
+- `templates/` — problem, research, gate, PRD, architecture, QA, release, analytics, and search templates.
+- `examples/` — fictional examples and test fixtures.
+- `PRODUCT-GUIDE.md` — extended package guide.
+- `storytelling-media/` — separate companion skills for stories, animation, film, and screen-media production.
 
-## Emotional design: peaks and valleys
+## Non-negotiable principles
 
-The framework explicitly maps emotional intensity over time. It supports tension, surprise, suspense, and adrenaline spikes—but requires story purpose, proportionate consequence, and recovery. Constant escalation is not a quality target. Do not exploit children, trauma, grief, addiction, or private vulnerabilities to keep people watching.
+1. Validate the user problem before committing to a solution.
+2. Distinguish facts, assumptions, decisions, and open questions.
+3. Trace every material requirement to evidence, a mandate, a verified constraint, or a labelled hypothesis.
+4. Design accessibility, privacy, security, testability, and operations into the product from the start.
+5. Keep human owners accountable for business, safety, legal, security, privacy, and release decisions.
+6. Continue learning after launch; revisit assumptions when actual behaviour contradicts them.
 
-## Project templates
+**Repository name target:** `pqc-product-ai-skills`
 
-- [Project brief](templates/project-brief.md)
-- [Audience profile](templates/audience-profile.md)
-- [Emotional arc map](templates/emotional-arc-map.md)
-- [Sensitivity review](templates/sensitivity-review.md)
-- [Risk register](templates/risk-register.md)
-- [Test-case suite](templates/test-case-suite.md)
-- [Content-rating assessment](templates/content-rating-assessment.md)
-- [Asset rights and consent register](templates/asset-rights-register.md)
-
-## Quality, safety, and security
-
-- Review age suitability and cumulative content impact.
-- Avoid stereotyping, dehumanisation, and collective blame.
-- Separate fictional action from real-world harmful instructions and stunt execution.
-- Protect scripts, research, participants, unreleased assets, credentials, and production accounts.
-- Obtain documented authority and consent for identifiable likeness, voice, and performance.
-- Track rights and provenance for music, footage, fonts, images, performances, and generated assets.
-- Use data minimisation, consent/notice, retention limits, and stronger safeguards for children.
-- Keep qualified humans responsible for legal, privacy, cultural, classification, child-safety, and stunt decisions.
-
-## Testing is mandatory
-
-Create tests when the project plan is drafted—not only after the film is complete. Run the relevant suite after the premise, outline, script, storyboard, animatic, rough cut, final master, localization, and release package. See:
-- [Test-case design skill](skills/12-test-cases-and-quality-gates/SKILL.md)
-- [Test-case catalog](docs/test-case-catalog.md)
-- [Example test suite](examples/test-case-examples.md)
-- [Test and release gates](docs/test-and-release-gates.md)
-
-Every test must have a reproducible procedure, observable expected result, evidence, status, severity, owner, reviewer, and retest result. No unresolved blocker may pass the release gate.
-
-## Research method and evidence quality
-
-Use [research methodology and evidence quality](docs/research-methodology-and-evidence.md) for audience studies, screenings, surveys, source evaluation, participant safeguards, and AI-assisted research disclosure.
-
-## Official references
-
-See [official references and maintenance](docs/official-references.md). It includes current starting points for CBFC, India DPDP Rules, BBFC, and FTC COPPA. Verify live requirements for each territory and release.
-
-## Repository map
-
-- SKILL.md: master AI/production orchestration.
-- skills/: 13 specialist skills.
-- docs/: operating guidance, standards, and source references.
-- templates/: reusable project records.
-- examples/: fictional test fixtures.
-- CONTRIBUTING.md: quality and contribution rules.
-- ROADMAP.md: planned releases.
-
-## Additional independent package: Software Product AI Skills
-
-This repository also contains a separate, folder-isolated software product lifecycle package covering discovery, user research, PRDs, UX/UI, architecture, APIs, AI features, implementation, QA, security, DevOps, and product analytics. Start at [software-product/README.md](software-product/README.md), read its [human-friendly module overview](software-product/MODULE-OVERVIEW.md), and use the [master skill](software-product/SKILL.md). Its specialist skills, docs, templates, and test catalog are kept independent from screen-media workflows.
-
-## Scope
-
-This repository is a production framework, not legal, clinical, or classification advice. It cannot guarantee audience reaction, legal compliance, platform acceptance, or commercial success. Escalate specialist decisions to qualified humans.
+For detailed module responsibilities, handoffs, roles, and the inventory-product example, read [MODULE-OVERVIEW.md](MODULE-OVERVIEW.md).

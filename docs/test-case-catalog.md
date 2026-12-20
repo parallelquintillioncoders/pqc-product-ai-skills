@@ -1,66 +1,108 @@
-# Milestone test-case catalog
+# Software Product Test-Case Catalog
 
-Use the full test-case skill and adapt these IDs to the project. A test is evidence-backed only when it names the exact version and records an actual result.
+Use this catalog as a starting point. Adapt each test to actual requirements, platforms, data, business rules, and risk. A test passes only when evidence from the current build/version is recorded.
 
-## Project-plan tests
-| ID | Test | Pass condition |
+## Discovery and planning
+| ID | Check | Expected evidence |
 |---|---|---|
-| PLAN-001 | Audience is defined | Primary audience, life-stage context, viewing environment, and language are stated |
-| PLAN-002 | Audience evidence is honest | Claims cite evidence or are explicitly marked as assumptions |
-| PLAN-003 | Story promise is clear | Independent reviewers can describe the genre and intended experience consistently |
-| PLAN-004 | Territory and format are declared | Distribution format, territories, and current policy owners are named |
-| PLAN-005 | Risk register exists | Audience, safety, culture, age, security, privacy, rights, and production risks have owners |
-| PLAN-006 | Acceptance criteria exist | Creative and release expectations are observable and testable |
+| DISC-001 | Problem is validated | Research notes identify user, context, frequency, severity, and current workaround |
+| DISC-002 | Assumptions are visible | Assumption register includes validation method and confidence |
+| DISC-003 | Success/stop criteria exist | Experiment plan states measurable thresholds before testing |
+| DISC-004 | Research readiness is reviewed | Research Readiness Gate records outcome, evidence, limitations, conditions, and decision owner |
+| PROD-001 | Outcome is measurable | Product brief links user outcomes to business and guardrail metrics |
 
-## Story and script tests
-| ID | Test | Pass condition |
+## Research Readiness Gate and PRD traceability
+| ID | Check | Expected evidence |
 |---|---|---|
-| STORY-001 | Protagonist goal | Goal is identifiable and drives meaningful choices |
-| STORY-002 | Stakes | Consequences matter and are understandable |
-| STORY-003 | Causality | Major events follow from actions, decisions, or discoveries |
-| STORY-004 | Genre promise | The story fulfils or deliberately reframes its genre promise |
-| CHAR-001 | Character motivation | Major choices align with established motivation or a shown change |
-| CONT-001 | Continuity | Timeline, geography, objects, and knowledge states remain coherent |
-| DLG-001 | Dialogue distinction | Main characters have distinguishable voices and avoid unnecessary exposition |
-| END-001 | Resolution | Central dramatic question receives a meaningful payoff |
+| GATE-001 | Research Readiness Gate exists | Gate record contains question, scope, sources, limitations, counter-evidence, outcome, owner, and approvals |
+| GATE-002 | PRD baseline respects gate outcome | PRD baseline is blocked for CONDITIONAL PASS or HOLD/STOP; WAIVER is scoped and approved |
+| GATE-003 | Waiver is not misrepresented | Mandatory trigger and authoritative evidence are recorded; PRD states user demand is not validated by waiver |
+| GATE-004 | Gate scope matches PRD scope | Any material scope expansion, new user group, or changed assumption reopens discovery and requires gate review |
+| PRD-004 | Requirements have evidence basis | Each material requirement links to evidence ID, mandate, verified constraint, or labelled hypothesis |
+| PRD-005 | Unvalidated assumptions have owners | Hypotheses have risk, owner, validation activity, and target review point |
 
-## Audience and emotional tests
-| ID | Test | Pass condition |
+## Requirements and UX
+| ID | Check | Expected evidence |
 |---|---|---|
-| AUD-001 | Audience comprehension | Intended viewers can summarise core conflict and stakes |
-| AUD-002 | Likes/dislikes evidence | Creative choices are not based on invented audience preferences |
-| EMO-001 | Emotional arc | Major peaks have story purpose and appropriate release |
-| EMO-002 | Sensory load | Sound, flashes, motion, and cutting are reviewed for audience/access needs |
-| ENG-001 | Ethical engagement | No coercive or vulnerability-targeted engagement tactic is used |
+| PRD-001 | Requirements are testable | Each critical requirement has ID, rationale, priority, and acceptance criteria |
+| PRD-002 | Scope is controlled | Non-goals, dependencies, and release boundary are documented |
+| PRD-003 | Failure states are defined | Empty, loading, validation, permission, timeout, offline, retry, and recovery flows are covered |
+| UX-001 | Primary workflow is usable | Representative users can complete core tasks or findings are recorded |
+| UX-002 | Accessibility is reviewed | Keyboard, focus, labels, contrast, text scaling, and assistive technology are checked |
+| UX-003 | Role access is clear | UI and APIs reflect the same role/permission model |
 
-## Safety, culture, and age tests
-| ID | Test | Pass condition |
+## Architecture and data
+| ID | Check | Expected evidence |
 |---|---|---|
-| AGE-001 | Age/content suitability | Scene-level and cumulative content impact are reviewed |
-| AGE-002 | Rating route | Territory-specific official requirements are verified by the owner |
-| CULT-001 | Context accuracy | Relevant cultural, religious, historical, and environmental details are supported |
-| CULT-002 | Representation | No unexamined stereotype, dehumanisation, or collective blame remains |
-| SAFE-001 | Dangerous imitation | No actionable real-world harmful method is provided or glamorised |
-| SAFE-002 | Sensitive topic | High-impact themes receive specialist review where needed |
-| STUNT-001 | Physical execution | Qualified stunt/safety professionals approve execution separately from story approval |
+| ARCH-001 | Architecture meets drivers | Decisions link to measurable requirements and trade-offs |
+| ARCH-002 | Failure modes are designed | Timeout, retry, degraded dependency, backup, and recovery decisions exist |
+| DATA-001 | Data lifecycle is clear | Data inventory records owner, sensitivity, purpose, retention, export, and deletion |
+| API-001 | API access is protected | Server enforces authentication, object-level authorization, validation, and rate limits |
+| MIG-001 | Migration is safe | Representative migration, reconciliation, backup, and recovery evidence exists |
 
-## Production, rights, security, and release tests
-| ID | Test | Pass condition |
+## Implementation and integration
+| ID | Check | Expected evidence |
 |---|---|---|
-| ANIM-001 | Visual continuity | Character, prop, setting, and screen geography are consistent |
-| ACCESS-001 | Accessibility | Captions/subtitles, readability, audio, and access needs are checked |
-| RIGHTS-001 | Rights and permissions | Every distributed asset has documented rights/consent and territory/use scope |
-| SYN-001 | Synthetic likeness/voice | Documented consent and required disclosures exist for identifiable synthetic media |
-| PRIV-001 | Research privacy | Collection is necessary, transparent, protected, and time-limited |
-| SEC-001 | Asset security | Restricted assets and credentials are not exposed; access is least-privilege |
-| TECH-001 | Master integrity | Final file plays and conforms to delivery specifications |
-| META-001 | Metadata/advisories | Descriptions, advisories, credits, and marketing claims are accurate |
-| SIGN-001 | Human approval | Required specialists and accountable producer have signed the current version |
+| ENG-001 | Code is reviewed | Pull request approval and CI results are recorded |
+| ENG-002 | Secrets are not exposed | Repository, artefacts, logs, and client bundle have no production secrets |
+| ENG-003 | Dependencies are reviewed | Versions, licences, vulnerability status, and owner are recorded |
+| INT-001 | Integration handles failure | Timeout, duplicate, retry, invalid response, quota, and outage cases pass |
+| INT-002 | Idempotency works | Duplicate requests do not create duplicate side effects where promised |
 
-## Failure handling
-- Blocker: stop the milestone/release until fixed or properly escalated; never waive child-safety, serious rights, privacy/security, or physical-safety concerns informally.
-- Major: correct or document an authorised exception and retest.
-- Minor: assign owner and due date; assess release impact.
-- Observation: record for learning and future improvement.
+## AI feature checks, when applicable
+| ID | Check | Expected evidence |
+|---|---|---|
+| AI-001 | AI use is justified | Product decision compares AI with simpler deterministic alternatives |
+| AI-002 | Prompt injection is tested | Untrusted content cannot override policy or extract protected data |
+| AI-003 | Tool permissions are constrained | Allowlist, schema validation, limits, and approval gates are tested |
+| AI-004 | Model failures are safe | Uncertainty, abstention, fallback, and human escalation are verified |
+| AI-005 | Model change is evaluated | Updated model/prompt passes the same representative evaluation suite |
 
-The test catalogue is a starting point. Project-specific tests must be added for actual story content, technology, territory, production method, audience, and distribution commitments.
+## Security, privacy, and operations
+| ID | Check | Expected evidence |
+|---|---|---|
+| SEC-001 | Authorization is enforced | Attempts to access another user's resources are denied server-side |
+| SEC-002 | Input is validated | Injection and malformed input tests are recorded |
+| PRIV-001 | Data collection is necessary | Purpose, notice/consent as applicable, access, and retention are documented |
+| OPS-001 | Backups can be restored | Restore drill evidence meets defined recovery objective |
+| OPS-002 | Rollback/recovery is viable | Staging exercise succeeds and owner is named |
+| OPS-003 | Monitoring is actionable | Alerts have thresholds, routes, and an accountable on-call owner |
+
+## Release and post-release
+| ID | Check | Expected evidence |
+|---|---|---|
+| REL-001 | Release blockers are zero | QA report shows no open blocker |
+| REL-002 | Smoke tests pass | Critical workflow results from target release are recorded |
+| REL-003 | Human approval exists | Product, QA, security/privacy, and operations sign-offs are recorded as applicable |
+| POST-001 | Outcomes are monitored | Dashboard includes product outcomes and reliability/security guardrails |
+| POST-002 | Production defects become tests | Incident/bug record links to a regression test |
+
+## Test statuses and severity
+- Pass: expected result met with evidence.
+- Fail: expected result not met.
+- Blocked: test cannot run; blocker and owner recorded.
+- Not Applicable: rationale and reviewer approval recorded.
+- Blocker/Critical: release stop until resolved or formally escalated under policy.
+- Major/Minor/Observation: prioritise, assign owner, and record release impact.
+
+The catalog is not a universal compliance checklist. Product-specific tests must be added for the actual domain, users, contracts, integrations, and territories.
+
+
+## Product catalogue search (when applicable)
+
+Use the dedicated [product search test catalog](product-search-test-catalog.md) and [search QA skill](../skills/14-product-search-and-discovery/SKILL.md). It adds exact SKU/model/barcode, typo and synonym, typed attributes, variants/offers, facets/counts, sort, pagination, inventory/price freshness, autocomplete, tenant isolation, query injection, relevance regression, index rebuild, and latency tests.
+
+
+## Research quality and evidence controls
+
+| ID | Scenario | Expected result |
+|---|---|---|
+| RES-001 | Research starts without a decision question | Research plan is blocked until a decision and answerable question are stated. |
+| RES-002 | A time-sensitive competitor price is cited | Exact plan, region, currency, billing period, source URL, and access date are recorded. |
+| RES-003 | A convenience sample is used for a survey | Report labels the sample as non-probability and does not claim population representativeness. |
+| RES-004 | Qualitative study uses a fixed arbitrary participant count | Plan must justify coverage and theme saturation rather than rely on a universal count. |
+| RES-005 | Research finds contradictory evidence | Synthesis preserves disagreement and investigates context; it does not average or discard conflicts. |
+| RES-006 | AI generates synthetic survey responses or personas | Synthetic material is labelled and excluded from human sample counts and human-evidence claims. |
+| RES-007 | AI transcribes or codes participant material | Approved data handling, task disclosure, source verification, and human validation are recorded. |
+| RES-008 | Market-size estimate is presented | Formula, geography, time period, unit, assumptions, source dates, range, and reachable-market constraints are documented. |
+| RES-009 | A research claim has no traceable source | Claim is marked as unsupported/assumption or removed from the decision conclusion. |

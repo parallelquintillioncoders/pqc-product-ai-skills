@@ -1,28 +1,21 @@
-# Skill index
+# Software Product Skill Index
 
-Run the skills in order when starting a new project. Re-run relevant skills whenever the story, audience, assets, territory, or production method changes.
+Start with the [Human-Friendly Module Overview](../MODULE-OVERVIEW.md) if you need to understand the complete journey. Use the master skill at the package root to sequence the work. Skills are modular; run relevant ones independently for focused tasks, but do not skip required risk and test gates.
 
-| # | Skill | Use it for |
+| # | Skill | Main outcome |
 |---|---|---|
-| 01 | [Audience intelligence](01-audience-intelligence/SKILL.md) | Evidence-based audience segments, motivations, dislikes, viewing context, and research boundaries |
-| 02 | [Age and content fit](02-age-and-content-fit/SKILL.md) | Developmental suitability, cumulative impact, and classification planning |
-| 03 | [Emotional design and suspense](03-emotional-design-and-suspense/SKILL.md) | Emotional arcs, adrenaline spikes, tension, surprise, and recovery |
-| 04 | [Culture, religion, and representation](04-culture-religion-and-representation/SKILL.md) | Context, accuracy, agency, stereotypes, and sensitivity review |
-| 05 | [Content safety and sensitive topics](05-content-safety-and-sensitive-topics/SKILL.md) | High-impact material, harm prevention, and escalation |
-| 06 | [Story architecture](06-story-architecture/SKILL.md) | Premise, logline, story engine, stakes, beat sheet, and payoff |
-| 07 | [Character and world bible](07-character-and-world-bible/SKILL.md) | Character arcs, world rules, relationships, and continuity |
-| 08 | [Screenwriting and dialogue](08-screenwriting-and-dialogue/SKILL.md) | Scenes, action lines, dialogue, subtext, and revisions |
-| 09 | [Animation and visual storytelling](09-animation-and-visual-storytelling/SKILL.md) | Visual direction, model sheets, storyboards, animatics, and rendering |
-| 10 | [Action and stunt design](10-action-and-stunt-design/SKILL.md) | Dramatic action, non-instructional depiction, and specialist handoff |
-| 11 | [Audience testing and feedback](11-audience-testing-and-feedback/SKILL.md) | Voluntary screenings, feedback, and revision evidence |
-| 12 | [Test cases and quality gates](12-test-cases-and-quality-gates/SKILL.md) | Plan tests, milestone suites, defect tracking, and release decisions |
-| 13 | [Production security and rights](13-production-security-and-rights/SKILL.md) | Privacy, vendor review, access control, consent, provenance, and rights |
-
-## Execution rule
-
-The audience, age, culture, safety, security, and rights skills are not one-time setup steps. Re-run them whenever relevant project facts change. The test-case skill runs at each milestone.
-
-
-## Research quality
-
-For audience and screening research, apply the shared [research methodology and evidence quality guide](../docs/research-methodology-and-evidence.md). It adds transparent sampling, provenance, triangulation, negative evidence, and AI-use disclosure to skills 01 and 11.
+| 01 | [Product discovery](01-product-discovery/SKILL.md) | Evidence-backed problem and opportunity |
+| 02 | [User research and personas](02-user-research-and-personas/SKILL.md) | User needs, jobs, personas, and journeys |
+| 03 | [Market and competitor analysis](03-market-and-competitor-analysis/SKILL.md) | Alternatives, positioning, and market risks |
+| 04 | [Requirements and PRD](04-requirements-and-prd/SKILL.md) | Testable scope and requirements |
+| 05 | [UX/UI and accessibility](05-ux-ui-and-accessibility/SKILL.md) | User flows, interaction, design system, and accessibility |
+| 06 | [Architecture and technology decisions](06-architecture-and-technology-decisions/SKILL.md) | System design and explicit trade-offs |
+| 07 | [Data, APIs, and integrations](07-data-apis-and-integrations/SKILL.md) | Data contracts and reliable integrations |
+| 08 | [AI features and automation](08-ai-features-and-automation/SKILL.md) | Measurable AI features with controls and fallbacks |
+| 09 | [Software engineering](09-software-engineering/SKILL.md) | Maintainable implementation and code review |
+| 10 | [Test cases and QA](10-test-cases-and-qa/SKILL.md) | Test coverage, evidence, and release gates |
+| 11 | [Security, privacy, and compliance](11-security-privacy-and-compliance/SKILL.md) | Threat controls and data governance |
+| 12 | [DevOps and operations](12-devops-release-and-operations/SKILL.md) | CI/CD, deployment, monitoring, and recovery |
+| 13 | [Analytics and product improvement](13-product-analytics-and-improvement/SKILL.md) | Outcome measurement and iteration |
+| 14 | [Product search and discovery](14-product-search-and-discovery/SKILL.md) | Product catalogue search, query understanding, relevance, facets, ranking, analytics, and QA |
+| 15 | [Research methodology and evidence synthesis](15-research-methodology-and-evidence-synthesis/SKILL.md) | Research protocol, source quality, sampling, analysis, triangulation, AI disclosure, and decision-ready evidence |

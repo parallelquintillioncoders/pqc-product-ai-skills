@@ -1,57 +1,98 @@
 # Research Methodology and Evidence Quality
 
-Research should inform decisions, not decorate a plan that has already been chosen. This guide applies to audience intelligence, screening feedback, cultural research, and other evidence-gathering work in screen-media projects.
+This guide turns the research skill into a reviewable operating standard. Apply it proportionately: a rapid discovery scan needs a clear question and dated evidence; a high-impact or systematic review needs a pre-specified protocol and stronger quality assurance.
 
-## Before research
-- Identify the creative or production decision the research must inform.
-- Write neutral, answerable questions.
-- Define the intended audience, territory, format, language, viewing context, and time period.
-- Separate known facts from hypotheses and creative preferences.
-- Choose a method appropriate to the question; do not use comments or a quick poll as a substitute for representative audience research.
+## 1. Research design selection
 
-## Method choice
-- Interviews and focus groups explore experiences, expectations, motivations, and interpretations; participants do not represent everyone who shares an identity.
-- Contextual observation and diary methods help understand viewing environments and behaviour over time.
-- Screening and usability-style tests assess comprehension, emotional response, pacing, accessibility, and story clarity.
-- Surveys can estimate patterns only when population, recruitment, sampling, questionnaire, and analysis are defensible.
-- Secondary research can inform historical, cultural, social, and market context but should be sourced and checked independently for consequential claims.
+| Decision need | Useful methods | What the method can support | Main limitation |
+|---|---|---|---|
+| Understand needs and motivations | Interviews, contextual inquiry | Experiences, language, motivations, hypotheses | Recall and social-desirability bias |
+| Understand real workflow | Observation, field study, task analysis | Steps, workarounds, context, handoffs | Context can change under observation |
+| Understand behaviour over time | Diary / longitudinal study | Patterns and changes across time | Attrition and self-report |
+| Diagnose interface problems | Qualitative usability testing | Where and why users struggle | Not a population prevalence estimate |
+| Measure task outcomes | Quantitative usability test | Task success, time, error rate | Needs a defensible design and sample |
+| Measure prevalence or distribution | Survey | Estimates for a defined target population | Sampling and nonresponse bias |
+| Understand existing product behaviour | Analytics, logs, support data | Observed patterns and trends | Instrumentation and selection bias; weak on why |
+| Understand external context | Desk/literature research | Published facts, official data, competitor evidence | Source quality, stale data, coverage gaps |
+| Test causal impact | Randomised experiment or credible quasi-experiment | Effect under stated assumptions | Confounding, power, implementation and ethics |
 
-## Evidence quality
-For every important claim, record the source, author/organisation, publication and access dates, geography, participants or population, method, sample, sponsor/conflicts, limitations, and exact finding. Prefer primary and authoritative sources for facts. Use multiple independent sources for consequential or contested claims. A source may be recent but methodologically weak, or authoritative but not relevant to the intended territory; state the limitation.
+Use mixed methods when necessary. For example, logs may show where abandonment happens, interviews can explain why, and usability tests can validate a proposed fix. Conflicting results are a research question, not a reason to average results.
 
-## Sampling and participant safeguards
-- Recruit for relevant behaviours, contexts, language, age/life-stage, accessibility, and viewing circumstances. Record missing perspectives and recruitment bias.
-- Do not use a universal participant count. For exploratory qualitative research, explain coverage and whether additional sessions are still changing the themes. For iterative tests, test, revise, and retest.
-- Do not treat convenience participants, online comments, social followers, or fan groups as statistically representative.
-- Make participation voluntary and informed. Provide accurate content advisories, allow participants to stop, and avoid unnecessary collection of sensitive data.
-- Apply additional child safeguarding and legally required consent procedures for minors. Do not solicit sensitive disclosures or use the screening to provoke distress.
+## 2. Evidence-source appraisal
 
-## Analysis and interpretation
-- Keep observed reactions, participant quotes, researcher interpretation, and creative decisions separate.
-- Preserve disagreement, minority experiences, and negative findings.
-- Distinguish comprehension (what viewers understood) from preference (what they liked) and prediction (what they say they might watch).
-- Avoid asking leading questions. Do not treat applause, star ratings, or a single strong reaction as proof of broad appeal.
-- Retest changes to core story logic, age suitability, cultural representation, emotional intensity, and accessibility.
+For every decision-critical source, record:
 
-## AI-assisted research
-AI may help with approved transcription, translation, search expansion, or first-pass theme grouping. Verify quotations and interpretations against source recordings/notes. Disclose material AI use and human validation. Never present generated audience personas or synthetic viewer responses as real participant evidence.
+- Author / organisation and source type.
+- Original URL or document identifier.
+- Publication date, last-updated date, access date, and underlying data period.
+- Geography, product tier/version, population, or unit of analysis.
+- Method, sampling frame, sample size, and response/coverage information when available.
+- Sponsorship, funding, affiliate relationships, or conflicts.
+- Claim supported, direct evidence location, and relevant quotation/data point.
+- Limitations, uncertainty, and independent corroboration.
+- Quality judgement: high, moderate, low, or unknown—with a written reason.
 
-## Reporting
-Every research report should include:
-1. Decision and research questions.
-2. Audience/territory/context and study dates.
-3. Methods, instruments, recruitment, sample size, and incentives.
-4. Evidence and findings with supporting records.
-5. Limitations, missing groups, and conflicting evidence.
-6. Creative implications and recommendations.
-7. Privacy, consent, data-handling, and AI-use disclosures.
-8. Reviewer and decision owner.
+A source may be authoritative but not directly relevant, recent but methodologically weak, or independent but based on a narrow sample. Do not collapse source quality into a single unqualified trust score.
 
-## References
-- NN/g qualitative user-research methods: https://www.nngroup.com/articles/qual-research-methods/
-- NN/g research-method selection framework: https://www.nngroup.com/articles/which-ux-research-methods/
-- GOV.UK user research manual: https://www.gov.uk/service-manual/user-research
-- AAPOR Disclosure Standards (updated 2026): https://aapor.org/standards-and-ethics/disclosure-standards/
-- PRISMA 2020 (for systematic review reporting): https://www.prisma-statement.org/
+## 3. Sampling and inference
 
-These are general methods references, not legal or child-safeguarding advice. Verify current requirements for each territory and study.
+- Define the target population before choosing participants or data sources.
+- For qualitative work, recruit to cover meaningful roles, behaviours, environments, and edge cases; explain why coverage is sufficient. Saturation is a judgement about whether new sessions materially change themes, not a magic participant count.
+- For iterative usability testing, use small rounds, fix discovered issues, and retest. The method is diagnostic, not automatically representative.
+- For quantitative studies, justify sample size and sampling method against the intended inference, precision/power target, expected effect/variance, nonresponse, and subgroup comparisons.
+- Label opt-in, convenience, panel, and volunteer samples. Do not describe them as representative without a defensible design.
+- Keep synthetic/AI-generated responses out of human sample counts.
+
+## 4. Qualitative and quantitative analysis
+
+Qualitative analysis should explain how notes became codes, themes, and findings. Preserve disconfirming cases and minority viewpoints. Use anonymised excerpts linked to evidence IDs; do not let an AI-generated theme replace source-level verification.
+
+Quantitative analysis must specify the denominator, exclusions, missing-data treatment, weighting, units, and statistical method. Report confidence intervals or margins of error only when supported by the sampling design and assumptions. Separate statistical significance from practical impact, and correlation from causation.
+
+## 5. Research protocol levels
+
+### Rapid evidence scan
+Use for time-bounded product decisions. Define the question, search likely authoritative sources, record exact queries and dates, appraise important sources, and state the scan's limits. Do not call it a systematic review.
+
+### Structured review
+Use where the decision is costly, disputed, regulated, or relies on broad external evidence. Predefine scope, sources, queries, eligibility, extraction fields, and appraisal method; retain exclusions and reconcile reviewers where feasible.
+
+### Systematic review
+Use only when comprehensive evidence identification and synthesis are required. Pre-specify a protocol, search multiple appropriate sources, document selection/extraction and risk-of-bias processes, and report transparently. PRISMA 2020 is a reporting guideline for systematic reviews; use the full checklist and flow reporting when the review type requires it. Cochrane guidance is specialised for intervention reviews and should not be mechanically applied to ordinary product discovery.
+
+## 6. Market and competitive research controls
+
+- Bound the market by geography, buyer/user, use case, time period, buying unit, and revenue model.
+- Calculate market size from explicit units and formulas. Compare top-down context with a bottom-up reachable customer/revenue model.
+- Report TAM, SAM, and SOM separately with assumptions, source dates, ranges, constraints, and sensitivity. SOM must reflect realistic acquisition and delivery capacity.
+- For competitor comparisons, compare like-for-like geography, plan, billing unit, feature availability, usage limits, and date.
+- Include the status quo, manual processes, internal builds, open source, and non-consumption.
+- Treat marketing claims and reviews as biased evidence unless independently corroborated.
+
+## 7. AI-assisted research disclosure
+
+Document the task AI performed (search expansion, summarisation, transcription, translation, coding, cleaning, or analysis), tool/model and date when known, which data it received, the human validation steps, and known limitations. Verify quotes, numbers, citations, and source context against original records. Synthetic participants are simulated inputs, not real users.
+
+## 8. Decision memo minimum structure
+
+1. Decision and primary research question.
+2. Scope, geography, time range, and method.
+3. Sources and sample details.
+4. Findings linked to evidence IDs.
+5. Contradictory and negative evidence.
+6. Confidence and limitations.
+7. Recommendation and trade-offs.
+8. Assumptions and evidence that would change the decision.
+9. AI-use and data-handling disclosure.
+10. Human owner and review date.
+
+## Reference standards and practical guidance
+
+- NN/g's qualitative research overview distinguishes what qualitative and quantitative methods can support and explains method combinations and saturation: https://www.nngroup.com/articles/qual-research-methods/
+- NN/g's method-selection framework maps methods to product-development stages and was reviewed in July 2026: https://www.nngroup.com/articles/which-ux-research-methods/
+- GOV.UK's user research manual covers planning, participant recruitment, informed consent, privacy, accessibility, methods, analysis, and sharing: https://www.gov.uk/service-manual/user-research
+- AAPOR Disclosure Standards (revised June 2026) specify transparency for population, sample, recruitment, instruments, field dates, quality controls, limitations, and AI use: https://aapor.org/standards-and-ethics/disclosure-standards/
+- PRISMA 2020 provides a reporting checklist for systematic reviews: https://www.prisma-statement.org/
+- Cochrane Handbook describes protocol-led systematic review methods, search/selection, bias assessment, synthesis, and interpretation, with a healthcare-intervention focus: https://www.cochrane.org/authors/handbooks-and-manuals/handbook
+
+These are starting points, not substitutes for domain-specific standards, ethics review, or local law.
