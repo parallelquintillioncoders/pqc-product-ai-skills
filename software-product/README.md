@@ -49,6 +49,7 @@ See skills/README.md.
 | 11 | Security, privacy, and compliance | Threat controls, data governance, and risk decisions |
 | 12 | DevOps, release, and operations | Reproducible builds, deployment, monitoring, and recovery |
 | 13 | Product analytics and continuous improvement | Evidence-led iteration and lifecycle maintenance |
+| 14 | Product search and discovery | Product catalogue search, relevance, ranking, facets, and search QA |
 | 15 | Research methodology and evidence synthesis | Reproducible research, source appraisal, sampling, triangulation, AI disclosure, and decision memos |
 
 ## Research methodology
