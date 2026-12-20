@@ -108,7 +108,7 @@ See [official references and maintenance](docs/official-references.md). It inclu
 
 ## Additional independent package: Software Product AI Skills
 
-This repository also contains a separate, folder-isolated software product lifecycle package covering discovery, user research, PRDs, UX/UI, architecture, APIs, AI features, implementation, QA, security, DevOps, and product analytics. Start at [software-product/README.md](software-product/README.md) and use its [master skill](software-product/SKILL.md). Its specialist skills, docs, templates, and test catalog are kept independent from screen-media workflows.
+This repository also contains a separate, folder-isolated software product lifecycle package covering discovery, user research, PRDs, UX/UI, architecture, APIs, AI features, implementation, QA, security, DevOps, and product analytics. Start at [software-product/README.md](software-product/README.md), read its [human-friendly module overview](software-product/MODULE-OVERVIEW.md), and use the [master skill](software-product/SKILL.md). Its specialist skills, docs, templates, and test catalog are kept independent from screen-media workflows.
 
 ## Scope
 
